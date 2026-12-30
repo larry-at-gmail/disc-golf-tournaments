@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDGA Tournaments</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f7f4; --panel: #fff; --text: #1b241d; --muted: #5d6a60; --line: #dce3dc;
+    --accent: #1f6b43; --on-accent: #fff; --low: #a35200; --full: #b3261e; --track: #e3e9e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131815; --panel: #1b221d; --text: #e7ede8; --muted: #9daba0; --line: #303a33;
+      --accent: #6cc794; --on-accent: #10251a; --low: #f0a35a; --full: #ff8a80; --track: #303a33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, sans-serif; }
+  main { max-width: 1240px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; }
+  h1 { font-size: 24px; margin: 0; }
+  #status { color: var(--muted); margin: 2px 0 0; }
+  #status.error { color: var(--full); }
+  button, select, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #refresh { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 6px; padding: 10px 20px; font-weight: 600; cursor: pointer; }
+  #refresh:disabled { opacity: .6; cursor: wait; }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0 12px; align-items: center; }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+  legend { float: left; margin-right: 10px; color: var(--muted); }
+  label { cursor: pointer; white-space: nowrap; }
+  input[type=checkbox] { accent-color: var(--accent); }
+  #q, #min, #max { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; width: 230px; }
+  #min, #max { width: 78px; }
+  .wrap { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: 0; }
+  th { padding: 0; white-space: nowrap; }
+  th button { background: none; border: 0; padding: 10px 12px; font-weight: 600; cursor: pointer; width: 100%; text-align: left; }
+  th[aria-sort=ascending] button::after { content: " ▲"; font-size: 10px; }
+  th[aria-sort=descending] button::after { content: " ▼"; font-size: 10px; }
+  td.date, td.tier, td.divs { white-space: nowrap; }
+  td.name { min-width: 260px; }
+  td a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  td a:hover { text-decoration: underline; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .bar { height: 4px; width: 90px; background: var(--track); border-radius: 2px; margin-top: 5px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .low { color: var(--low); font-weight: 600; } .full { color: var(--full); font-weight: 600; }
+  .tag { display: inline-block; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; font-size: 12px; color: var(--muted); }
+  td.divs button { background: none; border: 1px solid var(--line); border-radius: 5px; padding: 2px 8px; margin-top: 4px; font-size: 13px; cursor: pointer; }
+  td.divs button:disabled { opacity: .6; cursor: wait; }
+  .err { color: var(--full); font-size: 13px; white-space: normal; max-width: 170px; }
+  .empty { padding: 32px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>PDGA Tournaments</h1>
+      <p id="status" role="status">Loading…</p>
+    </div>
+  </header>
+  <div class="filters">
+    <fieldset id="f-state"><legend>State</legend></fieldset>
+    <fieldset id="f-tier"><legend>Tier</legend></fieldset>
+    <fieldset id="f-div"><legend>Division</legend></fieldset>
+    <label><input type="checkbox" id="open"> Registration open</label>
+    <label><input type="checkbox" id="pdga" checked> Include PDGA-only events</label>
+    <fieldset id="f-reg"><legend>Registered</legend>
+      <input id="min" type="number" min="0" placeholder="Min" aria-label="Minimum registered"> to
+      <input id="max" type="number" min="0" placeholder="Max" aria-label="Maximum registered">
+    </fieldset>
+    <input id="q" type="search" placeholder="Search name, city, course" aria-label="Search name, city or course">
+  </div>
+  <div class="wrap">
+    <table>
+      <thead><tr id="head"></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden></div>
+  </div>
+</main>
+<script src="data.js"></script>
+<script>
+const PUBLISHED = true;
+const $ = id => document.getElementById(id);
+const COLS = [
+  ['date', 'Date'], ['name', 'Tournament'], ['tier', 'Tier'], ['state', 'Location'],
+  ['divisions', 'Division signups'], ['registered', 'Registered'], ['capacity', 'Allowed'], ['left', 'Spots left'],
+];
+const GROUPS = { state: ['WA', 'OR', 'CA', 'AZ', 'NV', 'UT', 'TX'], tier: ['A', 'B', 'C'], div: ['MA60', 'MA3'] };
+let data = { tournaments: [], updatedAt: null };
+let sort = { key: 'date', dir: 1 };
+let polling = false;
+const busy = new Set(), failed = new Map(); // division lookups, by event url
+
+for (const [group, values] of Object.entries(GROUPS)) for (const v of values) {
+  const label = document.createElement('label');
+  const box = Object.assign(document.createElement('input'), { type: 'checkbox', checked: true, value: v });
+  box.addEventListener('change', render);
+  label.append(box, ' ' + v);
+  $('f-' + group).append(label);
+}
+for (const [key, text] of COLS) {
+  const th = document.createElement('th'), b = document.createElement('button');
+  th.dataset.key = key; b.textContent = text;
+  b.onclick = () => { sort = { key, dir: sort.key === key ? -sort.dir : 1 }; render(); };
+  th.append(b); $('head').append(th);
+}
+$('open').onchange = $('pdga').onchange = render;
+$('q').oninput = $('min').oninput = $('max').oninput = render;
+
+const checked = g => [...$('f-' + g).querySelectorAll('input:checked')].map(i => i.value);
+const left = t => t.registered != null && t.capacity != null ? Math.max(0, t.capacity - t.registered) : null;
+const valueOf = (t, key) => key === 'left' ? left(t) : key === 'divisions' ? t.divisions.join() : t[key];
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function render() {
+  const states = checked('state'), tiers = checked('tier'), divs = checked('div');
+  const min = $('min').value, max = $('max').value; // when either is set, events with no count are hidden
+  const q = $('q').value.trim().toLowerCase();
+  const list = data.tournaments.filter(t =>
+    states.includes(t.state) && t.tiers.some(x => tiers.includes(x)) && ($('pdga').checked || !t.pdgaOnly) &&
+    (t.pdgaOnly || t.divisions.some(x => divs.includes(x))) &&
+    (!$('open').checked || t.open) &&
+    (min === '' || (t.registered != null && t.registered >= +min)) &&
+    (max === '' || (t.registered != null && t.registered <= +max)) &&
+    (!q || `${t.name} ${t.city} ${t.course}`.toLowerCase().includes(q)));
+  list.sort((a, b) => {
+    const x = valueOf(a, sort.key), y = valueOf(b, sort.key);
+    if (x == null || y == null) return (x == null) - (y == null); // unknowns always last
+    const c = typeof x === 'number' ? x - y : String(x).localeCompare(String(y));
+    return c * sort.dir || a.date.localeCompare(b.date);
+  });
+  for (const th of $('head').children) {
+    if (th.dataset.key === sort.key) th.setAttribute('aria-sort', sort.dir > 0 ? 'ascending' : 'descending');
+    else th.removeAttribute('aria-sort');
+  }
+  $('rows').replaceChildren(...list.map(row));
+  $('empty').hidden = list.length > 0;
+  $('empty').textContent = data.tournaments.length ? 'No tournaments match these filters.' : 'No data yet. Click Refresh.';
+  if (!polling) showStatus(list.length);
+}
+
+function row(t) {
+  const tr = el('tr'), spots = left(t);
+  tr.append(el('td', 'date', t.dateText));
+  const name = el('td', 'name'), a = el('a', '', t.name);
+  a.href = t.url; a.target = '_blank'; a.rel = 'noopener';
+  name.append(a, t.pdgaOnly ? el('span', 'tag', 'PDGA calendar only') : el('div', 'sub', t.course));
+  if (t.pdgaOnly) a.style.display = 'block';
+  const reg = el('td', 'num', t.registered ?? '–');
+  if (spots != null && t.capacity) {
+    const bar = el('div', 'bar'), fill = el('i');
+    fill.style.width = Math.min(100, t.registered / t.capacity * 100) + '%';
+    bar.append(fill); reg.append(bar);
+  }
+  const cls = spots === 0 ? 'full' : t.open && spots != null && spots <= 10 ? 'low' : '';
+  const leftText = t.pdgaOnly ? '–' : spots === 0 ? 'Full' : !t.open ? (t.registered == null ? 'Not open' : 'Closed') : spots ?? '–';
+  tr.append(name, el('td', 'tier', t.tier), el('td', '', t.city), divisionCell(t),
+    reg, el('td', 'num', t.capacity ?? (t.pdgaOnly ? '–' : 'Not listed')), el('td', 'num ' + cls, leftText));
+  return tr;
+}
+
+function divisionCell(t) {
+  const td = el('td', 'divs'), c = data.counts?.[t.url];
+  const known = ['MA60', 'MA3'].filter(d => t.divisions.includes(d) || c?.[d]);
+  if (!known.length) td.append(el('div', 'sub', 'Not known yet'));
+  else if (c) for (const d of known) td.append(el('div', '', `${d}: ${c[d]}`));
+  else td.append(el('div', '', known.join(', ')));
+  if (c) {
+    const when = new Date(c.checkedAt).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    td.append(el('div', 'sub', `${c.total} total, ${when}`));
+  }
+  if (failed.has(t.url)) td.append(el('div', 'err', failed.get(t.url)));
+  if (PUBLISHED) return td;
+  const b = el('button', '', busy.has(t.url) ? 'Looking up…' : c ? 'Update' : 'Get division counts');
+  b.disabled = busy.has(t.url);
+  b.onclick = () => lookUp(t.url);
+  td.append(b);
+  return td;
+}
+
+async function lookUp(url) {
+  busy.add(url); failed.delete(url); render();
+  try {
+    const res = await fetch('/api/divisions?url=' + encodeURIComponent(url), { method: 'POST' });
+    const body = await res.json();
+    if (!res.ok) throw new Error(body.error);
+    (data.counts ??= {})[url] = body;
+  } catch (e) {
+    failed.set(url, e instanceof TypeError ? "Can't reach the local server." : e.message);
+  }
+  busy.delete(url); render();
+}
+
+function showStatus(shown) {
+  $('status').className = data.error ? 'error' : '';
+  const when = data.updatedAt ? 'Updated ' + new Date(data.updatedAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'Never refreshed';
+  $('status').textContent = data.error
+    ? `Refresh failed: ${data.error} ${data.updatedAt ? 'Showing older data. ' + when + '.' : ''}`
+    : `${shown} of ${data.tournaments.length} tournaments. ${when}.${data.warning ? ' ' + data.warning : ''}`;
+}
+
+async function load(method = 'GET') {
+  try {
+    const res = await fetch(method === 'POST' ? '/api/refresh' : '/api/tournaments', { method });
+    if (!res.ok) throw new Error('Server returned ' + res.status + '.');
+    data = await res.json();
+    polling = data.refreshing;
+    $('refresh').disabled = polling;
+    $('refresh').textContent = polling ? 'Refreshing…' : 'Refresh';
+    render();
+    if (polling) {
+      $('status').className = '';
+      $('status').textContent = data.progress;
+      setTimeout(load, 1000);
+    }
+  } catch (e) {
+    polling = false;
+    $('refresh').disabled = false; $('refresh').textContent = 'Refresh';
+    $('status').className = 'error';
+    $('status').textContent = location.protocol === 'file:'
+      ? 'Start the server with "node server.js", then open http://localhost:4060.'
+      : 'Can\'t reach the local server. Is "node server.js" still running?';
+  }
+}
+if (PUBLISHED) {
+  data = window.TOURNAMENT_DATA;
+  render();
+} else {
+  $('refresh').onclick = () => load('POST');
+  load();
+}
+</script>
+</body>
+</html>
