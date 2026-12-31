@@ -1,6 +1,6 @@
 # PDGA Tournaments
 
-Upcoming A, B and C tier PDGA tournaments in WA, OR, CA, AZ, NV, UT, TX and ID that offer MA60 or MA3, plus events that are only on the PDGA calendar so far (divisions not known yet).
+Upcoming A, B and C tier PDGA tournaments in WA, OR, CA, AZ, NV, UT, TX and ID that offer MP60, MA50, MA60, MA2, MA3 or MA4, plus events that are only on the PDGA calendar so far (divisions not known yet).
 
 To use it, download the repo and open `index.html` in a browser. No setup needed.
 

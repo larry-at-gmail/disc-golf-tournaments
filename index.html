@@ -52,6 +52,7 @@
   .bar i { display: block; height: 100%; background: var(--accent); }
   .low { color: var(--low); font-weight: 600; } .full { color: var(--full); font-weight: 600; }
   .tag { display: inline-block; border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; font-size: 12px; color: var(--muted); }
+  .divlist { display: flex; flex-wrap: wrap; gap: 0 10px; max-width: 170px; }
   td.divs button { background: none; border: 1px solid var(--line); border-radius: 5px; padding: 2px 8px; margin-top: 4px; font-size: 13px; cursor: pointer; }
   td.divs button:disabled { opacity: .6; cursor: wait; }
   .err { color: var(--full); font-size: 13px; white-space: normal; max-width: 170px; }
@@ -86,6 +87,7 @@
     td.name, td.place, td.divs { grid-column: 1 / -1; min-width: 0; }
     td.name a { font-size: 17px; line-height: 1.3; overflow-wrap: anywhere; display: block; }
     td.divs { white-space: normal; }
+    .divlist { max-width: none; }
     td.divs button { min-height: 40px; padding: 0 14px; }
     td.num { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 17px; }
     td.num::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
@@ -135,7 +137,7 @@
     <div class="empty" id="empty" hidden></div>
   </div>
 </main>
-<script src="data.js?v=1798747886078"></script>
+<script src="data.js?v=1798753131769"></script>
 <script>
 const PUBLISHED = true;
 const $ = id => document.getElementById(id);
@@ -143,7 +145,7 @@ const COLS = [
   ['date', 'Date'], ['name', 'Tournament'], ['tier', 'Tier'], ['state', 'Location'],
   ['divisions', 'Division signups'], ['registered', 'Registered'], ['capacity', 'Allowed'], ['left', 'Spots left'],
 ];
-const GROUPS = { state: ['WA', 'OR', 'CA', 'AZ', 'NV', 'UT', 'TX', 'ID'], tier: ['A', 'B', 'C'], div: ['MA60', 'MA3'] };
+const GROUPS = { state: ['WA', 'OR', 'CA', 'AZ', 'NV', 'UT', 'TX', 'ID'], tier: ['A', 'B', 'C'], div: ['MP60', 'MA50', 'MA60', 'MA2', 'MA3', 'MA4'] };
 let data = { tournaments: [], updatedAt: null };
 let sort = { key: 'date', dir: 1 };
 let polling = false;
@@ -233,10 +235,14 @@ function row(t) {
 
 function divisionCell(t) {
   const td = el('td', 'divs'), c = data.counts?.[t.url];
-  const known = ['MA60', 'MA3'].filter(d => t.divisions.includes(d) || c?.[d]);
+  const known = GROUPS.div.filter(d => t.divisions.includes(d) || c?.[d]);
   if (!known.length) td.append(el('div', 'sub', 'Not known yet'));
-  else if (c) for (const d of known) td.append(el('div', '', `${d}: ${c[d]}`));
-  else td.append(el('div', '', known.join(', ')));
+  else {
+    const list = el('div', 'divlist');
+    // counts saved before a division was added here won't include it
+    for (const d of known) list.append(el('span', '', c?.[d] == null ? d : `${d}: ${c[d]}`));
+    td.append(list);
+  }
   if (c) {
     const when = new Date(c.checkedAt).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
     td.append(el('div', 'sub', `${c.total} total, ${when}`));

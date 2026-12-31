@@ -16,8 +16,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109858"
   },
@@ -33,11 +37,14 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 21,
+   "registered": 23,
    "capacity": null,
-   "open": true,
+   "open": false,
    "divisions": [
-    "MA3"
+    "MA50",
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110370"
   },
@@ -53,12 +60,16 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 49,
+   "registered": 50,
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109220"
   },
@@ -78,8 +89,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109877"
   },
@@ -99,8 +114,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109876"
   },
@@ -120,31 +139,14 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110392"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Emigrant_Lake_Am_Day",
-   "name": "SOWS 2026-2027 Emigrant Lake Am Day",
-   "course": "Emigrant Lake Park",
-   "city": "Ashland, OR",
-   "state": "OR",
-   "dateText": "Sat, Jan 2, 2027",
-   "date": "2027-01-02",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 80,
-   "capacity": 80,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "110193"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/La_Mirada_Membership_Drive_2027",
@@ -162,31 +164,14 @@ window.TOURNAMENT_DATA = {
    "capacity": 194,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109146"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/The_2027_Boont_Bahlest_Tidrik",
-   "name": "The 2027 Boont Bahlest Tidrik",
-   "course": "Anderson Valley Brewing Company",
-   "city": "Boonville, CA",
-   "state": "CA",
-   "dateText": "Sat, Jan 2, 2027",
-   "date": "2027-01-02",
-   "tier": "XC",
-   "tiers": [
-    "C"
-   ],
-   "registered": 52,
-   "capacity": 90,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109312"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/2027_Flex_at_TC_Jester_2027",
@@ -200,12 +185,16 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 14,
+   "registered": 16,
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109385"
   },
@@ -225,8 +214,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 72,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109805"
   },
@@ -246,8 +239,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 72,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109763"
   },
@@ -263,14 +260,84 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 29,
+   "registered": 30,
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109946"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Emigrant_Lake_Am_Day",
+   "name": "SOWS 2026-2027 Emigrant Lake Am Day",
+   "course": "Emigrant Lake Park",
+   "city": "Ashland, OR",
+   "state": "OR",
+   "dateText": "Sat, Jan 2, 2027",
+   "date": "2027-01-02",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 80,
+   "capacity": 80,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "110193"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/The_2027_Boont_Bahlest_Tidrik",
+   "name": "The 2027 Boont Bahlest Tidrik",
+   "course": "Anderson Valley Brewing Company",
+   "city": "Boonville, CA",
+   "state": "CA",
+   "dateText": "Sat, Jan 2, 2027",
+   "date": "2027-01-02",
+   "tier": "XC",
+   "tiers": [
+    "C"
+   ],
+   "registered": 52,
+   "capacity": 90,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "109312"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/COWS_3_Cascades_Academy_Supported_by_Innova_2027",
+   "name": "COWS #3 – Cascades Academy – Supported by Innova",
+   "course": "Cascades Academy",
+   "city": "Tumalo, OR",
+   "state": "OR",
+   "dateText": "Sat, Jan 2, 2027",
+   "date": "2027-01-02",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 89,
+   "capacity": 89,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA2"
+   ],
+   "pdgaId": "109736"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Washout_at_El_Granada_presented_by_Coldwater_Ranch_DGC_2027",
@@ -288,9 +355,34 @@ window.TOURNAMENT_DATA = {
    "capacity": 53,
    "open": true,
    "divisions": [
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110011"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Emigrant_Lake_Pro_Day",
+   "name": "SOWS 2026-2027 Emigrant Lake Pro Day",
+   "course": "Emigrant Lake Park",
+   "city": "Ashland, OR",
+   "state": "OR",
+   "dateText": "Sun, Jan 3, 2027",
+   "date": "2027-01-03",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 18,
+   "capacity": 80,
+   "open": true,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "110194"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Palmers_1st_Flex_atGenerations_Park_With_Ideal_Discs_doing_payouts_2027",
@@ -308,30 +400,14 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109951"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Emigrant_Lake_Pro_Day",
-   "name": "SOWS 2026-2027 Emigrant Lake Pro Day",
-   "course": "Emigrant Lake Park",
-   "city": "Ashland, OR",
-   "state": "OR",
-   "dateText": "Sun, Jan 3, 2027",
-   "date": "2027-01-03",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 17,
-   "capacity": 80,
-   "open": true,
-   "divisions": [
-    "MA3"
-   ],
-   "pdgaId": "110194"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Dog_Haus_Open_warm_up_1_Flex_Start_2027",
@@ -349,8 +425,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110357"
   },
@@ -389,7 +469,10 @@ window.TOURNAMENT_DATA = {
    "capacity": 100,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109328"
@@ -410,7 +493,10 @@ window.TOURNAMENT_DATA = {
    "capacity": 100,
    "open": true,
    "divisions": [
-    "MA60"
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2"
    ],
    "pdgaId": "108959"
   },
@@ -426,12 +512,16 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 105,
+   "registered": 112,
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "108993"
   },
@@ -447,11 +537,14 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 80,
+   "registered": 77,
    "capacity": 100,
    "open": true,
    "divisions": [
-    "MA60"
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2"
    ],
    "pdgaId": "109017"
   },
@@ -471,8 +564,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 100,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109425"
   },
@@ -492,31 +589,14 @@ window.TOURNAMENT_DATA = {
    "capacity": 72,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109972"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/All_Day_Disc_Golf_Presents_New_Year_at_the_Veer_2027",
-   "name": "All Day Disc Golf Presents New Year at the Veer",
-   "course": "Glendoveer Golf & Tennis",
-   "city": "Portland, OR",
-   "state": "OR",
-   "dateText": "Sat, Jan 9, 2027",
-   "date": "2027-01-09",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 72,
-   "capacity": 72,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109405"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/JBs_flex_at_stone_bridge_2027",
@@ -534,8 +614,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110400"
   },
@@ -555,7 +639,10 @@ window.TOURNAMENT_DATA = {
    "capacity": 90,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110188"
@@ -576,9 +663,34 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110186"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/All_Day_Disc_Golf_Presents_New_Year_at_the_Veer_2027",
+   "name": "All Day Disc Golf Presents New Year at the Veer",
+   "course": "Glendoveer Golf & Tennis",
+   "city": "Portland, OR",
+   "state": "OR",
+   "dateText": "Sat, Jan 9, 2027",
+   "date": "2027-01-09",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 72,
+   "capacity": 72,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "109405"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Lanksy_s_Ridge_Run_2027",
@@ -596,7 +708,10 @@ window.TOURNAMENT_DATA = {
    "capacity": 45,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109799"
@@ -617,8 +732,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109952"
   },
@@ -638,8 +757,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110276"
   },
@@ -659,8 +781,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110277"
   },
@@ -680,8 +805,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110279"
   },
@@ -701,8 +829,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110280"
   },
@@ -722,10 +853,37 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110008"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Whistlers_Remix_Pro_Day",
+   "name": "SOWS 2026-2027 Whistlers Remix Pro Day",
+   "course": "Whistler's Bend",
+   "city": "Roseburg, OR",
+   "state": "OR",
+   "dateText": "Sat, Jan 16, 2027",
+   "date": "2027-01-16",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "110468"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Polar_Open_2027",
@@ -743,8 +901,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 90,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "108987"
   },
@@ -764,7 +926,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109258"
@@ -785,52 +950,14 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109600"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/Silver_Mini_Club_Invitational_2027",
-   "name": "Silver Mini Club Invitational 2027",
-   "course": "Espiritu Santo DGC",
-   "city": "Schroeder, TX",
-   "state": "TX",
-   "dateText": "Sat, Jan 16, 2027",
-   "date": "2027-01-16",
-   "tier": "XC",
-   "tiers": [
-    "C"
-   ],
-   "registered": 10,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109562"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2027_Riverside_Rescue_Am_powered_by_NADGT",
-   "name": "2027 Riverside Rescue: Am - powered by NADGT",
-   "course": "Riverside",
-   "city": "Sumner, WA",
-   "state": "WA",
-   "dateText": "Sat, Jan 16, 2027",
-   "date": "2027-01-16",
-   "tier": "B",
-   "tiers": [
-    "B"
-   ],
-   "registered": 20,
-   "capacity": 72,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "110131"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Timber_Park",
@@ -848,36 +975,20 @@ window.TOURNAMENT_DATA = {
    "capacity": 125,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110133"
   },
   {
-   "url": "https://www.discgolfscene.com/tournaments/Iron_Dragon_Open_Winter_Edition_2027",
-   "name": "Iron Dragon Open: Winter Edition",
-   "course": "Dragonfly DGC",
-   "city": "Lehi, UT",
-   "state": "UT",
-   "dateText": "Sat, Jan 16, 2027",
-   "date": "2027-01-16",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 12,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MA3"
-   ],
-   "pdgaId": "109597"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Whistlers_Remix_Pro_Day",
-   "name": "SOWS 2026-2027 Whistlers Remix Pro Day",
-   "course": "Whistler's Bend",
-   "city": "Roseburg, OR",
+   "url": "https://www.discgolfscene.com/tournaments/COWS_4_Juniper_Hills_Supported_by_Innova_2027",
+   "name": "COWS #4 – Juniper Hills – Supported by Innova",
+   "course": "Juniper Hills",
+   "city": "Madras, OR",
    "state": "OR",
    "dateText": "Sat, Jan 16, 2027",
    "date": "2027-01-16",
@@ -889,9 +1000,33 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA50",
+    "MA2"
+   ],
+   "pdgaId": "110382"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Silver_Mini_Club_Invitational_2027",
+   "name": "Silver Mini Club Invitational 2027",
+   "course": "Espiritu Santo DGC",
+   "city": "Schroeder, TX",
+   "state": "TX",
+   "dateText": "Sat, Jan 16, 2027",
+   "date": "2027-01-16",
+   "tier": "XC",
+   "tiers": [
+    "C"
+   ],
+   "registered": 10,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
     "MA3"
    ],
-   "pdgaId": "110468"
+   "pdgaId": "109562"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/SUDGA_Series_Mathis_Park_2027",
@@ -909,9 +1044,57 @@ window.TOURNAMENT_DATA = {
    "capacity": 65,
    "open": true,
    "divisions": [
-    "MA3"
+    "MA50",
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110411"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_Riverside_Rescue_Am_powered_by_NADGT",
+   "name": "2027 Riverside Rescue: Am - powered by NADGT",
+   "course": "Riverside",
+   "city": "Sumner, WA",
+   "state": "WA",
+   "dateText": "Sat, Jan 16, 2027",
+   "date": "2027-01-16",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "registered": 20,
+   "capacity": 72,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "110131"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Iron_Dragon_Open_Winter_Edition_2027",
+   "name": "Iron Dragon Open: Winter Edition",
+   "course": "Dragonfly DGC",
+   "city": "Lehi, UT",
+   "state": "UT",
+   "dateText": "Sat, Jan 16, 2027",
+   "date": "2027-01-16",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 12,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "109597"
   },
   {
    "pdgaId": "109367",
@@ -933,25 +1116,28 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
-   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Whistlers_Remix_Am_Day",
-   "name": "SOWS 2026-2027 Whistlers Remix Am Day",
-   "course": "Whistler's Bend",
-   "city": "Roseburg, OR",
-   "state": "OR",
+   "url": "https://www.discgolfscene.com/tournaments/Lake_and_Sea_Fundraiser_Singles_2027",
+   "name": "Lake & Sea Fundraiser Singles",
+   "course": "Seatac DGC",
+   "city": "Seatac, WA",
+   "state": "WA",
    "dateText": "Sun, Jan 17, 2027",
    "date": "2027-01-17",
    "tier": "C",
    "tiers": [
     "C"
    ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
+   "registered": 9,
+   "capacity": 72,
+   "open": true,
    "divisions": [
-    "MA60",
-    "MA3"
+    "MP60",
+    "MA50",
+    "MA2",
+    "MA3",
+    "MA4"
    ],
-   "pdgaId": "110469"
+   "pdgaId": "110072"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Palmers_Buffalo_Winter_1_Rounder_With_Devils_Den_doing_AMs_payouts_2027",
@@ -969,8 +1155,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 72,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109878"
   },
@@ -990,30 +1180,37 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110010"
   },
   {
-   "url": "https://www.discgolfscene.com/tournaments/Lake_and_Sea_Fundraiser_Singles_2027",
-   "name": "Lake & Sea Fundraiser Singles",
-   "course": "Seatac DGC",
-   "city": "Seatac, WA",
-   "state": "WA",
+   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Whistlers_Remix_Am_Day",
+   "name": "SOWS 2026-2027 Whistlers Remix Am Day",
+   "course": "Whistler's Bend",
+   "city": "Roseburg, OR",
+   "state": "OR",
    "dateText": "Sun, Jan 17, 2027",
    "date": "2027-01-17",
    "tier": "C",
    "tiers": [
     "C"
    ],
-   "registered": 9,
-   "capacity": 72,
-   "open": true,
+   "registered": null,
+   "capacity": null,
+   "open": false,
    "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
     "MA3"
    ],
-   "pdgaId": "110072"
+   "pdgaId": "110469"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Mlk_flex_at_fritz_2027",
@@ -1031,8 +1228,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110180"
   },
@@ -1052,8 +1252,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110282"
   },
@@ -1073,8 +1276,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110283"
   },
@@ -1113,8 +1319,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110284"
   },
@@ -1134,8 +1343,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110285"
   },
@@ -1155,8 +1367,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110286"
   },
@@ -1176,10 +1391,36 @@ window.TOURNAMENT_DATA = {
    "capacity": 110,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110225"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_Condor_World_Championships_2027",
+   "name": "2027 Condor World Championships",
+   "course": "Auburn Regional Park",
+   "city": "Auburn, CA",
+   "state": "CA",
+   "dateText": "Sat, Jan 23, 2027",
+   "date": "2027-01-23",
+   "tier": "XC",
+   "tiers": [
+    "C"
+   ],
+   "registered": 19,
+   "capacity": 72,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "110016"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/All_Day_Disc_Golf_Presents_Its_Going_Down_Im_Yelling_Timber_2027",
@@ -1197,7 +1438,9 @@ window.TOURNAMENT_DATA = {
    "capacity": 84,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109369"
@@ -1218,8 +1461,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109545"
   },
@@ -1239,30 +1485,36 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109538"
   },
   {
-   "url": "https://www.discgolfscene.com/tournaments/2027_Condor_World_Championships_2027",
-   "name": "2027 Condor World Championships",
-   "course": "Auburn Regional Park",
-   "city": "Auburn, CA",
-   "state": "CA",
-   "dateText": "Sat, Jan 23, 2027",
-   "date": "2027-01-23",
-   "tier": "XC",
+   "url": "https://www.discgolfscene.com/tournaments/2027_Santiam_Open",
+   "name": "2027 Santiam Open Presented by Resistance Discs",
+   "course": "Santiam Golf Course",
+   "city": "Sublimity, OR",
+   "state": "OR",
+   "dateText": "Sun, Jan 24, 2027",
+   "date": "2027-01-24",
+   "tier": "B",
    "tiers": [
-    "C"
+    "B"
    ],
-   "registered": 19,
-   "capacity": 72,
+   "registered": 144,
+   "capacity": 144,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
+    "MA2",
     "MA3"
    ],
-   "pdgaId": "110016"
+   "pdgaId": "109353"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Palmers_Winter_Wonderland_1_Round_at_DL_Jackson_Supported_by_Innova_2027",
@@ -1280,8 +1532,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 80,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109874"
   },
@@ -1301,30 +1557,14 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110153"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2027_Santiam_Open",
-   "name": "2027 Santiam Open Presented by Resistance Discs",
-   "course": "Santiam Golf Course",
-   "city": "Sublimity, OR",
-   "state": "OR",
-   "dateText": "Sun, Jan 24, 2027",
-   "date": "2027-01-24",
-   "tier": "B",
-   "tiers": [
-    "B"
-   ],
-   "registered": 144,
-   "capacity": 144,
-   "open": true,
-   "divisions": [
-    "MA3"
-   ],
-   "pdgaId": "109353"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Harvey_Penick_Winter_Classic_27",
@@ -1342,10 +1582,32 @@ window.TOURNAMENT_DATA = {
    "capacity": 90,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109500"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_La_Mirada_Open_PRO_WEEKEND_2027",
+   "name": "2027 La Mirada Open - PRO WEEKEND (CDGS event #2) - presented by INNOVA",
+   "course": "La Mirada Regional Park",
+   "city": "La Mirada, CA",
+   "state": "CA",
+   "dateText": "Fri-Sun, Jan 29-31, 2027",
+   "date": "2027-01-29",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": 123,
+   "capacity": 160,
+   "open": true,
+   "divisions": [
+    "MP60"
+   ],
+   "pdgaId": "109101"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Rio_Blanco_Freeze_2027",
@@ -1363,31 +1625,14 @@ window.TOURNAMENT_DATA = {
    "capacity": 108,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109879"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/The_Centennial_2027_Championship",
-   "name": "The Centennial 2027 Championship",
-   "course": "Centennial Park",
-   "city": "Pearland, TX",
-   "state": "TX",
-   "dateText": "Sat, Jan 30, 2027",
-   "date": "2027-01-30",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 50,
-   "capacity": 50,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109495"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Highland_Springs_Ice_Bowl_CEP_Charity_Rated_2027",
@@ -1405,7 +1650,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109198"
@@ -1426,8 +1674,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 150,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110431"
   },
@@ -1447,10 +1699,38 @@ window.TOURNAMENT_DATA = {
    "capacity": 90,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110291"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/The_Centennial_2027_Championship",
+   "name": "The Centennial 2027 Championship",
+   "course": "Centennial Park",
+   "city": "Pearland, TX",
+   "state": "TX",
+   "dateText": "Sat, Jan 30, 2027",
+   "date": "2027-01-30",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 50,
+   "capacity": 50,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109495"
   },
   {
    "pdgaId": "109872",
@@ -1487,8 +1767,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110377"
   },
@@ -1508,7 +1792,10 @@ window.TOURNAMENT_DATA = {
    "capacity": 72,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110103"
@@ -1529,9 +1816,61 @@ window.TOURNAMENT_DATA = {
    "capacity": 424,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60"
    ],
    "pdgaId": "109179"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Slingin_Singles_Presented_by_Emerald_City_Discs_2027",
+   "name": "Slingin' Singles 5 presented by Emerald City Discs",
+   "course": "Lakewood @ Dick Thurnau Park",
+   "city": "Seattle, WA",
+   "state": "WA",
+   "dateText": "Sat, Feb 6, 2027",
+   "date": "2027-02-06",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 8,
+   "capacity": 72,
+   "open": true,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109845"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/12th_Annual_El_Paso_Ice_Bowl_Chains_for_Change_2027",
+   "name": "12th Annual El Paso Ice Bowl - Chains for Change",
+   "course": "Nations Tobin",
+   "city": "El Paso, TX",
+   "state": "TX",
+   "dateText": "Sat-Sun, Feb 6-7, 2027",
+   "date": "2027-02-06",
+   "tier": "XC",
+   "tiers": [
+    "C"
+   ],
+   "registered": 5,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109629"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Auburn_Rain_or_Shine_2027",
@@ -1549,8 +1888,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "108954"
   },
@@ -1570,8 +1912,11 @@ window.TOURNAMENT_DATA = {
    "capacity": 160,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109147"
   },
@@ -1591,7 +1936,9 @@ window.TOURNAMENT_DATA = {
    "capacity": 70,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109311"
@@ -1612,52 +1959,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109356"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/Slingin_Singles_Presented_by_Emerald_City_Discs_2027",
-   "name": "Slingin' Singles 5 presented by Emerald City Discs",
-   "course": "Lakewood @ Dick Thurnau Park",
-   "city": "Seattle, WA",
-   "state": "WA",
-   "dateText": "Sat, Feb 6, 2027",
-   "date": "2027-02-06",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 8,
-   "capacity": 72,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109845"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/12th_Annual_El_Paso_Ice_Bowl_Chains_for_Change_2027",
-   "name": "12th Annual El Paso Ice Bowl - Chains for Change",
-   "course": "Nations Tobin",
-   "city": "El Paso, TX",
-   "state": "TX",
-   "dateText": "Sat-Sun, Feb 6-7, 2027",
-   "date": "2027-02-06",
-   "tier": "XC",
-   "tiers": [
-    "C"
-   ],
-   "registered": 4,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109629"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Lumberton_Throw_Down_2027",
@@ -1675,8 +1982,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110368"
   },
@@ -1700,6 +2010,51 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
+   "url": "https://www.discgolfscene.com/tournaments/49th_Annual_Wintertime_Open_Pro_Weekend_Presented_by_Legacy_Discs_2027",
+   "name": "49th Annual Wintertime Open (Pro Weekend) - Presented by Legacy Discs",
+   "course": "Oak Grove (Hahamongna Park)",
+   "city": "Pasadena, CA",
+   "state": "CA",
+   "dateText": "Fri-Sun, Feb 12-14, 2027",
+   "date": "2027-02-12",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": 41,
+   "capacity": 144,
+   "open": true,
+   "divisions": [
+    "MP60"
+   ],
+   "pdgaId": "109919"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_Northern_California_Disc_Golf_Memorial_Sponsored_By_Innova_and_1849_Brewing_Co_2027",
+   "name": "2027 Northern California Disc Golf Memorial Sponsored By Innova & 1849 Brewing Co.",
+   "course": "Western Gateway Park",
+   "city": "Penn Valley, CA",
+   "state": "CA",
+   "dateText": "Sat, Feb 13, 2027",
+   "date": "2027-02-13",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 9,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109998"
+  },
+  {
    "url": "https://www.discgolfscene.com/tournaments/Riverfront_Rumble_Presented_by_Ghost_Town_Discs_and_HH_Design_Studio_2027",
    "name": "Riverfront Rumble Singles Presented by Coldwater Ranch DGC",
    "course": "Cottonwood Riverfront Park",
@@ -1715,8 +2070,11 @@ window.TOURNAMENT_DATA = {
    "capacity": 108,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109323"
   },
@@ -1736,31 +2094,13 @@ window.TOURNAMENT_DATA = {
    "capacity": 50,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109336"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2027_Northern_California_Disc_Golf_Memorial_Sponsored_By_Innova_and_1849_Brewing_Co_2027",
-   "name": "2027 Northern California Disc Golf Memorial Sponsored By Innova & 1849 Brewing Co.",
-   "course": "Western Gateway Park",
-   "city": "Penn Valley, CA",
-   "state": "CA",
-   "dateText": "Sat, Feb 13, 2027",
-   "date": "2027-02-13",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 9,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109998"
   },
   {
    "pdgaId": "109399",
@@ -1797,31 +2137,13 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110434"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/Fort_Bragg_Transmission_and_Auto_presents_The_16th_Annual_Fort_Bragg_Ice_Bowl_powered_by_Innova_Discs_2027",
-   "name": "Fort Bragg Transmission and Auto presents The 17th Annual Fort Bragg Ice Bowl powered by Innova Discs",
-   "course": "College of the Redwoods",
-   "city": "Fort Bragg, CA",
-   "state": "CA",
-   "dateText": "Sat, Feb 20, 2027",
-   "date": "2027-02-20",
-   "tier": "XC",
-   "tiers": [
-    "C"
-   ],
-   "registered": 5,
-   "capacity": 90,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109309"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Freeze_2027",
@@ -1839,31 +2161,13 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "108990"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/Paseo_Vista_Shootout_Presented_by_Infinite_Discs_2027",
-   "name": "Paseo Vista Shootout Presented by Infinite Discs",
-   "course": "Paseo Vista",
-   "city": "Chandler, AZ",
-   "state": "AZ",
-   "dateText": "Sat, Feb 20, 2027",
-   "date": "2027-02-20",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "110403"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/29th_Annual_Otter_Open_2027",
@@ -1881,31 +2185,13 @@ window.TOURNAMENT_DATA = {
    "capacity": 160,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109661"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_x_Zanfel_Dallas_Premier_Presented_by_Meridian_Discs",
-   "name": "2027 NADGT x Zanfel Dallas Premier Presented by Meridian Discs",
-   "course": "Gateway Park",
-   "city": "Fort Worth, TX",
-   "state": "TX",
-   "dateText": "Sat-Sun, Feb 20-21, 2027",
-   "date": "2027-02-20",
-   "tier": "A",
-   "tiers": [
-    "A"
-   ],
-   "registered": 2,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109539"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/3rd_Annual_Meridian_Discs_Classic_2026",
@@ -1923,8 +2209,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 90,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110353"
   },
@@ -1944,31 +2234,14 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109784"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/49th_Annual_Wintertime_Open_Amateur_Weekend_Presented_by_Legacy_Discs_2027",
-   "name": "49th Annual Wintertime Open (Amateur Weekend) - Presented by Legacy Discs",
-   "course": "Oak Grove (Hahamongna Park)",
-   "city": "Pasadena, CA",
-   "state": "CA",
-   "dateText": "Sat-Sun, Feb 20-21, 2027",
-   "date": "2027-02-20",
-   "tier": "B",
-   "tiers": [
-    "B"
-   ],
-   "registered": 22,
-   "capacity": 144,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109920"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Yuba_Safari_2027",
@@ -1986,10 +2259,107 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110059"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Fort_Bragg_Transmission_and_Auto_presents_The_16th_Annual_Fort_Bragg_Ice_Bowl_powered_by_Innova_Discs_2027",
+   "name": "Fort Bragg Transmission and Auto presents The 17th Annual Fort Bragg Ice Bowl powered by Innova Discs",
+   "course": "College of the Redwoods",
+   "city": "Fort Bragg, CA",
+   "state": "CA",
+   "dateText": "Sat, Feb 20, 2027",
+   "date": "2027-02-20",
+   "tier": "XC",
+   "tiers": [
+    "C"
+   ],
+   "registered": 5,
+   "capacity": 90,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "109309"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Paseo_Vista_Shootout_Presented_by_Infinite_Discs_2027",
+   "name": "Paseo Vista Shootout Presented by Infinite Discs",
+   "course": "Paseo Vista",
+   "city": "Chandler, AZ",
+   "state": "AZ",
+   "dateText": "Sat, Feb 20, 2027",
+   "date": "2027-02-20",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "110403"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_x_Zanfel_Dallas_Premier_Presented_by_Meridian_Discs",
+   "name": "2027 NADGT x Zanfel Dallas Premier Presented by Meridian Discs",
+   "course": "Gateway Park",
+   "city": "Fort Worth, TX",
+   "state": "TX",
+   "dateText": "Sat-Sun, Feb 20-21, 2027",
+   "date": "2027-02-20",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": 2,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109539"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/49th_Annual_Wintertime_Open_Amateur_Weekend_Presented_by_Legacy_Discs_2027",
+   "name": "49th Annual Wintertime Open (Amateur Weekend) - Presented by Legacy Discs",
+   "course": "Oak Grove (Hahamongna Park)",
+   "city": "Pasadena, CA",
+   "state": "CA",
+   "dateText": "Sat-Sun, Feb 20-21, 2027",
+   "date": "2027-02-20",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "registered": 22,
+   "capacity": 144,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "109920"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/2027_Battle_at_the_Bluff_2027",
@@ -2007,8 +2377,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110384"
   },
@@ -2066,10 +2439,36 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109340"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Lake_and_Sea_2027",
+   "name": "Lake & Sea 2027",
+   "course": "Seatac DGC",
+   "city": "Seatac, WA",
+   "state": "WA",
+   "dateText": "Sat-Sun, Feb 27-28, 2027",
+   "date": "2027-02-27",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA2",
+    "MA3"
+   ],
+   "pdgaId": "110073"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/3rd_Annual_Early_Spring_Madness_Sponsored_by_Innova_Disc_Presented_by_SandS_DGC_2027",
@@ -2088,8 +2487,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109741"
   },
@@ -2109,29 +2512,11 @@ window.TOURNAMENT_DATA = {
    "capacity": 74,
    "open": true,
    "divisions": [
-    "MA60"
+    "MA50",
+    "MA60",
+    "MA2"
    ],
    "pdgaId": "110269"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/Lake_and_Sea_2027",
-   "name": "Lake & Sea 2027",
-   "course": "Seatac DGC",
-   "city": "Seatac, WA",
-   "state": "WA",
-   "dateText": "Sat-Sun, Feb 27-28, 2027",
-   "date": "2027-02-27",
-   "tier": "B",
-   "tiers": [
-    "B"
-   ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "divisions": [
-    "MA3"
-   ],
-   "pdgaId": "110073"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Flexing_Owl_Open_II_2027",
@@ -2149,7 +2534,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110378"
@@ -2170,8 +2558,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 136,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109884"
   },
@@ -2192,30 +2584,14 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109177"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2027_St_Patricks_Classic_California_St_Am_Championships_Hosted_by_Final_9_Sports_Sponsored_by_Innova",
-   "name": "2027 St. Patrick's Classic - California St. Am. Championships - Hosted by Final 9 Sports - Sponsored by Innova",
-   "course": "Shady Oaks Park",
-   "city": "Sacramento (Orangevale), CA",
-   "state": "CA",
-   "dateText": "Fri-Sun, Mar 12-14, 2027",
-   "date": "2027-03-12",
-   "tier": "A",
-   "tiers": [
-    "A"
-   ],
-   "registered": 10,
-   "capacity": 190,
-   "open": true,
-   "divisions": [
-    "MA60"
-   ],
-   "pdgaId": "109515"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/25th_Annual_Crush_on_the_Concho_2027",
@@ -2233,10 +2609,36 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109531"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_St_Patricks_Classic_California_St_Am_Championships_Hosted_by_Final_9_Sports_Sponsored_by_Innova",
+   "name": "2027 St. Patrick's Classic - California St. Am. Championships - Hosted by Final 9 Sports - Sponsored by Innova",
+   "course": "Shady Oaks Park",
+   "city": "Sacramento (Orangevale), CA",
+   "state": "CA",
+   "dateText": "Fri-Sun, Mar 12-14, 2027",
+   "date": "2027-03-12",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": 10,
+   "capacity": 190,
+   "open": true,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2"
+   ],
+   "pdgaId": "109515"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_29th_Annual_Red_Rock_Show_A_HOTT_Points_Event_Presented_by_MINT_Discs_2027",
@@ -2254,8 +2656,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109427"
   },
@@ -2275,8 +2681,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110065"
   },
@@ -2296,10 +2706,58 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110146"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_St_Patricks_Classic_Pro_Presented_by_Final_9_Sports_Supported_by_Innova",
+   "name": "2027 St. Patrick's Classic Pro - Presented by Final 9 Sports - Supported by Innova",
+   "course": "Shady Oaks Park",
+   "city": "Sacramento (Orangevale), CA",
+   "state": "CA",
+   "dateText": "Fri-Sun, Mar 19-21, 2027",
+   "date": "2027-03-19",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MP60"
+   ],
+   "pdgaId": "109514"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/The_2027_Reverberate_Open_presented_by_Wild_Rose_Athletics",
+   "name": "The 2027 Reverberate Open presented by Wild Rose Athletics",
+   "course": "Horning's Hideout",
+   "city": "North Plains, OR",
+   "state": "OR",
+   "dateText": "Sat, Mar 20, 2027",
+   "date": "2027-03-20",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "registered": 8,
+   "capacity": 144,
+   "open": true,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109883"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Little_River_Charity_Disc_Golf_Tournament_Supported_by_Innova_Discs_2027",
@@ -2313,11 +2771,13 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 13,
+   "registered": 12,
    "capacity": 150,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109313"
@@ -2338,31 +2798,13 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109432"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/The_2027_Reverberate_Open_presented_by_Wild_Rose_Athletics",
-   "name": "The 2027 Reverberate Open presented by Wild Rose Athletics",
-   "course": "Horning's Hideout",
-   "city": "North Plains, OR",
-   "state": "OR",
-   "dateText": "Sat, Mar 20, 2027",
-   "date": "2027-03-20",
-   "tier": "B",
-   "tiers": [
-    "B"
-   ],
-   "registered": 8,
-   "capacity": 144,
-   "open": true,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109883"
   },
   {
    "pdgaId": "110361",
@@ -2437,8 +2879,11 @@ window.TOURNAMENT_DATA = {
    "capacity": 80,
    "open": true,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109668"
   },
@@ -2496,8 +2941,12 @@ window.TOURNAMENT_DATA = {
    "capacity": 72,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109846"
   },
@@ -2517,8 +2966,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109429"
   },
@@ -2538,8 +2991,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110064"
   },
@@ -2559,6 +3016,7 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA2",
     "MA3"
    ],
    "pdgaId": "108955"
@@ -2579,30 +3037,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60"
    ],
    "pdgaId": "108956"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2027_Austin_Amateur_Series_Qualifier_Roy_G",
-   "name": "2027 Austin Amateur Series Qualifier - Roy G",
-   "course": "Roy G. Guerrero Colorado River Metro Park",
-   "city": "Austin, TX",
-   "state": "TX",
-   "dateText": "Sat, Apr 10, 2027",
-   "date": "2027-04-10",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "109433"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Desert_Spring_Open_2027",
@@ -2620,10 +3059,37 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "110084"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_Austin_Amateur_Series_Qualifier_Roy_G",
+   "name": "2027 Austin Amateur Series Qualifier - Roy G",
+   "course": "Roy G. Guerrero Colorado River Metro Park",
+   "city": "Austin, TX",
+   "state": "TX",
+   "dateText": "Sat, Apr 10, 2027",
+   "date": "2027-04-10",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109433"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/SUDGA_Series_Grandpas_Pond_2027",
@@ -2641,7 +3107,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
-    "MA3"
+    "MA50",
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110408"
   },
@@ -2699,8 +3168,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109603"
   },
@@ -2720,7 +3193,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
-    "MA60"
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2"
    ],
    "pdgaId": "109652"
   },
@@ -2740,8 +3216,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109332"
   },
@@ -2780,7 +3260,10 @@ window.TOURNAMENT_DATA = {
    "capacity": 200,
    "open": true,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109041"
@@ -2825,6 +3308,25 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
+   "pdgaId": "108957",
+   "name": "Auburn Open",
+   "state": "CA",
+   "city": "Auburn, CA",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "date": "2027-05-07",
+   "dateText": "Fri-Sun, May 7-9, 2027",
+   "url": "https://www.pdga.com/tour/event/108957",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
    "url": "https://www.discgolfscene.com/tournaments/2026_Smash_and_Tap_Open_2027",
    "name": "2027 Smash & Tap Open",
    "course": "Eagle Island State Park",
@@ -2840,9 +3342,31 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109639"
+  },
+  {
+   "pdgaId": "109773",
+   "name": "2027 Santa Cruz Masters Cup- PRO Weekend",
+   "state": "CA",
+   "city": "Santa Cruz, CA",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "date": "2027-05-14",
+   "dateText": "Fri-Sun, May 14-16, 2027",
+   "url": "https://www.pdga.com/tour/event/109773",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
   },
   {
    "pdgaId": "109585",
@@ -2917,7 +3441,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109460"
@@ -2938,8 +3465,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109430"
   },
@@ -2997,7 +3528,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109993"
@@ -3038,7 +3572,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
-    "MA60"
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2"
    ],
    "pdgaId": "109592"
   },
@@ -3096,8 +3633,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109435"
   },
@@ -3157,8 +3697,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109436"
   },
@@ -3197,7 +3741,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
-    "MA3"
+    "MA50",
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110471"
   },
@@ -3256,8 +3803,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110086"
   },
@@ -3353,9 +3904,30 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA50",
     "MA60"
    ],
    "pdgaId": "109650"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/52nd_Annual_Washington_State_Championships_Doug_Newland_Memorial_PRO_Divisions_2027",
+   "name": "52nd Annual Washington State Championships - Doug Newland Memorial - PRO Divisions",
+   "course": "Fort Steilacoom Park",
+   "city": "South Tacoma, WA",
+   "state": "WA",
+   "dateText": "Sat-Sun, Sep 4-5, 2027",
+   "date": "2027-09-04",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MP60"
+   ],
+   "pdgaId": "109651"
   },
   {
    "pdgaId": "110265",
@@ -3411,8 +3983,11 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109426"
   },
@@ -3471,7 +4046,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "108913"
@@ -3511,8 +4089,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109428"
   },
@@ -3532,7 +4114,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": true,
    "divisions": [
-    "MA3"
+    "MA50",
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "110409"
   },
@@ -3652,6 +4237,26 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
+   "url": "https://www.discgolfscene.com/tournaments/MINT_DISCS_presents_the_37th_Veterans_Park_Open_PRO_2027",
+   "name": "MINT DISCS presents the 37th Veterans Park Open (PRO)",
+   "course": "Veteran's Park",
+   "city": "Arlington, TX",
+   "state": "TX",
+   "dateText": "Fri-Sun, Nov 12-14, 2027",
+   "date": "2027-11-12",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MP60"
+   ],
+   "pdgaId": "109886"
+  },
+  {
    "url": "https://www.discgolfscene.com/tournaments/Slaughter_Showdown_2027_A_HOTT_Points_Event_Presented_by_MINT",
    "name": "Slaughter Showdown 2027 (A HOTT Points Event) - Presented by MINT",
    "course": "Searight Park",
@@ -3667,8 +4272,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109438"
   },
@@ -3688,8 +4297,12 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109604"
   },
@@ -3709,7 +4322,10 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
+    "MA2",
     "MA3"
    ],
    "pdgaId": "109823"
@@ -3730,18 +4346,26 @@ window.TOURNAMENT_DATA = {
    "capacity": 150,
    "open": false,
    "divisions": [
+    "MP60",
+    "MA50",
     "MA60",
-    "MA3"
+    "MA2",
+    "MA3",
+    "MA4"
    ],
    "pdgaId": "109617"
   }
  ],
  "counts": {
   "https://www.discgolfscene.com/tournaments/Rio_Blanco_Freeze_2027": {
-   "total": 48,
+   "total": 53,
+   "MP60": 1,
+   "MA50": 11,
    "MA60": 4,
-   "MA3": 11,
-   "checkedAt": "2026-12-26T06:10:22.215Z"
+   "MA2": 4,
+   "MA3": 13,
+   "MA4": 9,
+   "checkedAt": "2026-12-31T21:39:06.450Z"
   },
   "https://www.pdga.com/tour/event/109042": {
    "total": 0,
@@ -3762,5 +4386,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2026-12-31T20:11:26.078Z"
+ "updatedAt": "2026-12-31T21:38:51.769Z"
 };
