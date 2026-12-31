@@ -56,6 +56,43 @@
   td.divs button:disabled { opacity: .6; cursor: wait; }
   .err { color: var(--full); font-size: 13px; white-space: normal; max-width: 170px; }
   .empty { padding: 32px; text-align: center; color: var(--muted); }
+  #more { display: contents; }
+  .phone { display: none; }
+  @media (max-width: 760px) {
+    main { padding: 16px 12px 40px; }
+    h1 { font-size: 22px; }
+    input, select, button { font-size: 16px !important; } /* smaller text makes iPhones zoom in on tap */
+    .filters { gap: 10px; margin: 14px 0; }
+    .filters #q { order: -1; width: 100%; padding: 10px 12px; }
+    .phone { display: block; }
+    #toggle, #sort { flex: 1; min-width: 0; min-height: 44px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 0 12px; }
+    #more { display: none; width: 100%; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px 14px; }
+    #more.show { display: block; }
+    #more fieldset { gap: 0 20px; margin-top: 8px; }
+    #more legend { float: none; width: 100%; padding: 0; }
+    #more label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; }
+    #more > label { display: flex; }
+    #more input[type=checkbox] { width: 20px; height: 20px; margin: 0; }
+    #f-reg { gap: 0 10px !important; }
+    #min, #max { width: 100px; }
+    .wrap { background: none; border: 0; overflow: visible; }
+    thead { display: none; }
+    table, tbody { display: block; }
+    tbody tr { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 10px; }
+    tbody td { display: block; border: 0; padding: 0; min-width: 0; }
+    td.date { grid-area: 1 / 1 / 2 / 3; color: var(--muted); }
+    td.tier { grid-area: 1 / 3; text-align: right; font-weight: 600; }
+    td.tier::after { content: "-tier"; }
+    td.name, td.place, td.divs { grid-column: 1 / -1; min-width: 0; }
+    td.name a { font-size: 17px; line-height: 1.3; overflow-wrap: anywhere; display: block; }
+    td.divs { white-space: normal; }
+    td.divs button { min-height: 40px; padding: 0 14px; }
+    td.num { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 17px; }
+    td.num::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+    tr.pdga-only td.num { display: none; }
+    .bar { width: 100%; }
+    .err { max-width: none; }
+  }
 </style>
 </head>
 <body>
@@ -67,6 +104,17 @@
     </div>
   </header>
   <div class="filters">
+    <button id="toggle" class="phone" aria-expanded="false" aria-controls="more">Filters</button>
+    <select id="sort" class="phone" aria-label="Sort by">
+      <option value="date 1">Soonest first</option>
+      <option value="left -1">Most spots left</option>
+      <option value="left 1">Fewest spots left</option>
+      <option value="registered -1">Most registered</option>
+      <option value="registered 1">Fewest registered</option>
+      <option value="name 1">Name</option>
+      <option value="state 1">State</option>
+    </select>
+    <div id="more">
     <fieldset id="f-state"><legend>State</legend></fieldset>
     <fieldset id="f-tier"><legend>Tier</legend></fieldset>
     <fieldset id="f-div"><legend>Division</legend></fieldset>
@@ -76,6 +124,7 @@
       <input id="min" type="number" min="0" placeholder="Min" aria-label="Minimum registered"> to
       <input id="max" type="number" min="0" placeholder="Max" aria-label="Maximum registered">
     </fieldset>
+    </div>
     <input id="q" type="search" placeholder="Search name, city, course" aria-label="Search name, city or course">
   </div>
   <div class="wrap">
@@ -116,6 +165,9 @@ for (const [key, text] of COLS) {
 $('open').onchange = $('pdga').onchange = render;
 $('q').oninput = $('min').oninput = $('max').oninput = render;
 
+$('toggle').onclick = () => $('toggle').setAttribute('aria-expanded', $('more').classList.toggle('show'));
+$('sort').onchange = () => { const [key, dir] = $('sort').value.split(' '); sort = { key, dir: +dir }; render(); };
+
 const checked = g => [...$('f-' + g).querySelectorAll('input:checked')].map(i => i.value);
 const left = t => t.registered != null && t.capacity != null ? Math.max(0, t.capacity - t.registered) : null;
 const valueOf = (t, key) => key === 'left' ? left(t) : key === 'divisions' ? t.divisions.join() : t[key];
@@ -148,6 +200,10 @@ function render() {
     if (th.dataset.key === sort.key) th.setAttribute('aria-sort', sort.dir > 0 ? 'ascending' : 'descending');
     else th.removeAttribute('aria-sort');
   }
+  $('sort').value = `${sort.key} ${sort.dir}`;
+  const active = Object.entries(GROUPS).filter(([g, all]) => checked(g).length < all.length).length
+    + $('open').checked + !$('pdga').checked + (min !== '' || max !== '');
+  $('toggle').textContent = active ? `Filters (${active} on)` : 'Filters';
   $('rows').replaceChildren(...list.map(row));
   $('empty').hidden = list.length > 0;
   $('empty').textContent = data.tournaments.length ? 'No tournaments match these filters.' : 'No data yet. Click Refresh.';
@@ -155,7 +211,7 @@ function render() {
 }
 
 function row(t) {
-  const tr = el('tr'), spots = left(t);
+  const tr = el('tr', t.pdgaOnly ? 'pdga-only' : ''), spots = left(t);
   tr.append(el('td', 'date', t.dateText));
   const name = el('td', 'name'), a = el('a', '', t.name);
   a.href = t.url; a.target = '_blank'; a.rel = 'noopener';
@@ -169,8 +225,9 @@ function row(t) {
   }
   const cls = spots === 0 ? 'full' : t.open && spots != null && spots <= 10 ? 'low' : '';
   const leftText = t.pdgaOnly ? '–' : spots === 0 ? 'Full' : !t.open ? (t.registered == null ? 'Not open' : 'Closed') : spots ?? '–';
-  tr.append(name, el('td', 'tier', t.tier), el('td', '', t.city), divisionCell(t),
+  tr.append(name, el('td', 'tier', t.tier), el('td', 'place', t.city), divisionCell(t),
     reg, el('td', 'num', t.capacity ?? (t.pdgaOnly ? '–' : 'Not listed')), el('td', 'num ' + cls, leftText));
+  [...tr.querySelectorAll('.num')].forEach((td, i) => { td.dataset.label = ['Registered', 'Allowed', 'Spots left'][i]; });
   return tr;
 }
 
