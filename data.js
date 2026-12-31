@@ -12,7 +12,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 24,
+   "registered": 33,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -33,7 +33,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 8,
+   "registered": 14,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -53,7 +53,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 38,
+   "registered": 41,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -179,7 +179,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 47,
+   "registered": 48,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -466,7 +466,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 23,
+   "registered": 24,
    "capacity": 100,
    "open": true,
    "divisions": [
@@ -694,7 +694,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 6,
+   "registered": 7,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -734,7 +734,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 85,
+   "registered": 90,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -755,7 +755,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 112,
+   "registered": 113,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -818,7 +818,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 19,
+   "registered": 20,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -980,7 +980,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 10,
+   "registered": 9,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1154,7 +1154,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 53,
+   "registered": 54,
    "capacity": 110,
    "open": true,
    "divisions": [
@@ -1341,7 +1341,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 52,
+   "registered": 53,
    "capacity": 108,
    "open": true,
    "divisions": [
@@ -1465,7 +1465,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 13,
+   "registered": 14,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -2054,27 +2054,6 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "109340"
   },
   {
-   "url": "https://www.discgolfscene.com/tournaments/Lake_and_Sea_2027",
-   "name": "Lake & Sea 2027",
-   "course": "Seatac DGC",
-   "city": "Seatac, WA",
-   "state": "WA",
-   "dateText": "Sat-Sun, Feb 27-28, 2027",
-   "date": "2027-02-27",
-   "tier": "B",
-   "tiers": [
-    "B"
-   ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "divisions": [
-    "MA60",
-    "MA3"
-   ],
-   "pdgaId": "110073"
-  },
-  {
    "url": "https://www.discgolfscene.com/tournaments/3rd_Annual_Early_Spring_Madness_Sponsored_by_Innova_Disc_Presented_by_SandS_DGC_2027",
    "name": "3rd Annual (Early) Spring Madness - Sponsored by Innova Disc - Presented by S&S DGC",
    "course": "DL Jackson Private Course",
@@ -2115,6 +2094,26 @@ window.TOURNAMENT_DATA = {
     "MA60"
    ],
    "pdgaId": "110269"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Lake_and_Sea_2027",
+   "name": "Lake & Sea 2027",
+   "course": "Seatac DGC",
+   "city": "Seatac, WA",
+   "state": "WA",
+   "dateText": "Sat-Sun, Feb 27-28, 2027",
+   "date": "2027-02-27",
+   "tier": "B",
+   "tiers": [
+    "B"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MA3"
+   ],
+   "pdgaId": "110073"
   },
   {
    "pdgaId": "110378",
@@ -3743,5 +3742,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2026-12-31T07:25:32.618Z"
+ "updatedAt": "2026-12-31T15:11:27.496Z"
 };
