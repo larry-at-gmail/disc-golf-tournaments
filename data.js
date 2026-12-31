@@ -12,9 +12,9 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 33,
+   "registered": 73,
    "capacity": null,
-   "open": true,
+   "open": false,
    "divisions": [
     "MA60",
     "MA3"
@@ -33,7 +33,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 14,
+   "registered": 21,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -53,7 +53,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 41,
+   "registered": 49,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -74,7 +74,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 2,
+   "registered": 3,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -116,7 +116,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 7,
+   "registered": 8,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -159,7 +159,7 @@ window.TOURNAMENT_DATA = {
     "C"
    ],
    "registered": 196,
-   "capacity": 196,
+   "capacity": 194,
    "open": false,
    "divisions": [
     "MA60",
@@ -179,7 +179,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 48,
+   "registered": 52,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -242,7 +242,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 23,
+   "registered": 24,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -250,6 +250,27 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "109763"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/Another_Year_Another_Round_2027_Flex_Start",
+   "name": "Another Year Another Round 2027 (Flex Start)",
+   "course": "The Woods at Trinity",
+   "city": "McKinney, TX",
+   "state": "TX",
+   "dateText": "Sat, Jan 2, 2027",
+   "date": "2027-01-02",
+   "tier": "Flex C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 29,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "109946"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Washout_at_El_Granada_presented_by_Coldwater_Ranch_DGC_2027",
@@ -270,26 +291,6 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "110011"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/Another_Year_Another_Round_2027_Flex_Start",
-   "name": "Another Year Another Round 2027 (Flex Start)",
-   "course": "The Woods at Trinity",
-   "city": "McKinney, TX",
-   "state": "TX",
-   "dateText": "Sat, Jan 2, 2027",
-   "date": "2027-01-02",
-   "tier": "Flex C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 29,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MA3"
-   ],
-   "pdgaId": "109946"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Palmers_1st_Flex_atGenerations_Park_With_Ideal_Discs_doing_payouts_2027",
@@ -324,7 +325,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 15,
+   "registered": 17,
    "capacity": 80,
    "open": true,
    "divisions": [
@@ -425,7 +426,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 107,
+   "registered": 105,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -466,7 +467,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 24,
+   "registered": 25,
    "capacity": 100,
    "open": true,
    "divisions": [
@@ -571,7 +572,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 11,
+   "registered": 12,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -664,23 +665,46 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110277"
   },
   {
-   "pdgaId": "110279",
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Keizer_Rapids_3",
    "name": "2027 NADGT: Flex @ Keizer Rapids #3",
-   "state": "OR",
+   "course": "Keizer Rapids",
    "city": "Keizer, OR",
-   "tier": "C",
+   "state": "OR",
+   "dateText": "Wed, Jan 13, 2027",
+   "date": "2027-01-13",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-01-13",
-   "dateText": "Wed, Jan 13, 2027",
-   "url": "https://www.pdga.com/tour/event/110279",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110279"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Keizer_Rapids_4",
+   "name": "2027 NADGT: Flex @ Keizer Rapids #4",
+   "course": "Keizer Rapids",
+   "city": "Keizer, OR",
+   "state": "OR",
+   "dateText": "Thu, Jan 14, 2027",
+   "date": "2027-01-14",
+   "tier": "Flex C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110280"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Polar_Open_Friday_Flex_at_Bill_Allen_2027",
@@ -702,25 +726,6 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "110008"
-  },
-  {
-   "pdgaId": "110280",
-   "name": "2027 NADGT: Flex @ Keizer Rapids #4",
-   "state": "OR",
-   "city": "Keizer, OR",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2027-01-15",
-   "dateText": "Fri, Jan 15, 2027",
-   "url": "https://www.pdga.com/tour/event/110280",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Polar_Open_2027",
@@ -755,7 +760,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 113,
+   "registered": 115,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -776,7 +781,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 20,
+   "registered": 22,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -869,6 +874,26 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "109597"
   },
   {
+   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Whistlers_Remix_Pro_Day",
+   "name": "SOWS 2026-2027 Whistlers Remix Pro Day",
+   "course": "Whistler's Bend",
+   "city": "Roseburg, OR",
+   "state": "OR",
+   "dateText": "Sat, Jan 16, 2027",
+   "date": "2027-01-16",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MA3"
+   ],
+   "pdgaId": "110468"
+  },
+  {
    "url": "https://www.discgolfscene.com/tournaments/SUDGA_Series_Mathis_Park_2027",
    "name": "SUDGA Series: Mathis Park",
    "course": "Mathis Park",
@@ -889,25 +914,6 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110411"
   },
   {
-   "pdgaId": "110468",
-   "name": "SOWS 2026-2027 Whistlers Remix Pro Day",
-   "state": "OR",
-   "city": "Roseburg, OR",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2027-01-16",
-   "dateText": "Sat, Jan 16, 2027",
-   "url": "https://www.pdga.com/tour/event/110468",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
-  },
-  {
    "pdgaId": "109367",
    "name": "23rd Annual Humboldt County Ice Bowl (CEP Charity - Not Rated)",
    "state": "CA",
@@ -925,6 +931,27 @@ window.TOURNAMENT_DATA = {
    "capacity": null,
    "open": false,
    "pdgaOnly": true
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/SOWS_2026_2027_Whistlers_Remix_Am_Day",
+   "name": "SOWS 2026-2027 Whistlers Remix Am Day",
+   "course": "Whistler's Bend",
+   "city": "Roseburg, OR",
+   "state": "OR",
+   "dateText": "Sun, Jan 17, 2027",
+   "date": "2027-01-17",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110469"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Palmers_Buffalo_Winter_1_Rounder_With_Devils_Den_doing_AMs_payouts_2027",
@@ -989,25 +1016,6 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110072"
   },
   {
-   "pdgaId": "110469",
-   "name": "SOWS 2026-2027 Whistlers Remix AM Day",
-   "state": "OR",
-   "city": "Roseburg, OR",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2027-01-17",
-   "dateText": "Sun, Jan 17, 2027",
-   "url": "https://www.pdga.com/tour/event/110469",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
-  },
-  {
    "url": "https://www.discgolfscene.com/tournaments/Mlk_flex_at_fritz_2027",
    "name": "Mlk flex at fritz",
    "course": "Fritz Park",
@@ -1029,42 +1037,46 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110180"
   },
   {
-   "pdgaId": "110282",
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Vance_Park",
    "name": "2027 NADGT: Flex @ Vance Park #1",
-   "state": "OR",
+   "course": "Vance Park",
    "city": "Gresham, OR",
-   "tier": "C",
+   "state": "OR",
+   "dateText": "Mon, Jan 18, 2027",
+   "date": "2027-01-18",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-01-18",
-   "dateText": "Mon, Jan 18, 2027",
-   "url": "https://www.pdga.com/tour/event/110282",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110282"
   },
   {
-   "pdgaId": "110283",
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Vance_Park_2",
    "name": "2027 NADGT: Flex @ Vance Park #2",
-   "state": "OR",
+   "course": "Vance Park",
    "city": "Gresham, OR",
-   "tier": "C",
+   "state": "OR",
+   "dateText": "Tue, Jan 19, 2027",
+   "date": "2027-01-19",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-01-19",
-   "dateText": "Tue, Jan 19, 2027",
-   "url": "https://www.pdga.com/tour/event/110283",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110283"
   },
   {
    "pdgaId": "109322",
@@ -1086,61 +1098,67 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
-   "pdgaId": "110284",
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Vance_Park_3",
    "name": "2027 NADGT: Flex @ Vance Park #3",
-   "state": "OR",
+   "course": "Vance Park",
    "city": "Gresham, OR",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2027-01-20",
+   "state": "OR",
    "dateText": "Wed, Jan 20, 2027",
-   "url": "https://www.pdga.com/tour/event/110284",
-   "course": "",
-   "divisions": [],
+   "date": "2027-01-20",
+   "tier": "Flex C",
+   "tiers": [
+    "C"
+   ],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110284"
   },
   {
-   "pdgaId": "110285",
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Vance_Park_4",
    "name": "2027 NADGT: Flex @ Vance Park #4",
-   "state": "OR",
+   "course": "Vance Park",
    "city": "Gresham, OR",
-   "tier": "C",
+   "state": "OR",
+   "dateText": "Thu, Jan 21, 2027",
+   "date": "2027-01-21",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-01-21",
-   "dateText": "Thu, Jan 21, 2027",
-   "url": "https://www.pdga.com/tour/event/110285",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110285"
   },
   {
-   "pdgaId": "110286",
+   "url": "https://www.discgolfscene.com/tournaments/2027_NADGT_Flex_at_Vance_Park_5",
    "name": "2027 NADGT: Flex @ Vance Park #5",
-   "state": "OR",
+   "course": "Vance Park",
    "city": "Gresham, OR",
-   "tier": "C",
+   "state": "OR",
+   "dateText": "Fri, Jan 22, 2027",
+   "date": "2027-01-22",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-01-22",
-   "dateText": "Fri, Jan 22, 2027",
-   "url": "https://www.pdga.com/tour/event/110286",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110286"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Sailtime_Presents_The_Gorilla_Invitational_in_Sugarland_The_Sugarland_Showdown_2027",
@@ -1175,7 +1193,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 9,
+   "registered": 10,
    "capacity": 84,
    "open": true,
    "divisions": [
@@ -1404,7 +1422,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 50,
+   "registered": 51,
    "capacity": 150,
    "open": true,
    "divisions": [
@@ -1548,7 +1566,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 50,
+   "registered": 52,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -1859,7 +1877,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 7,
+   "registered": 11,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -2087,7 +2105,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 12,
+   "registered": 13,
    "capacity": 74,
    "open": true,
    "divisions": [
@@ -2116,23 +2134,25 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110073"
   },
   {
-   "pdgaId": "110378",
+   "url": "https://www.discgolfscene.com/tournaments/Flexing_Owl_Open_II_2027",
    "name": "Flexing Owl Open II",
-   "state": "OR",
+   "course": "The Hoot",
    "city": "Canby, OR",
-   "tier": "C",
+   "state": "OR",
+   "dateText": "Sun, Feb 28, 2027",
+   "date": "2027-02-28",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-02-28",
-   "dateText": "Sun, Feb 28, 2027",
-   "url": "https://www.pdga.com/tour/event/110378",
-   "course": "",
-   "divisions": [],
-   "registered": null,
+   "registered": 6,
    "capacity": null,
    "open": false,
-   "pdgaOnly": true
+   "divisions": [
+    "MA60",
+    "MA3"
+   ],
+   "pdgaId": "110378"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/2027_AGL_Open_Presented_By_Innova_Discs_2027",
@@ -2146,7 +2166,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 38,
+   "registered": 39,
    "capacity": 136,
    "open": true,
    "divisions": [
@@ -2335,7 +2355,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 7,
+   "registered": 8,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -3742,5 +3762,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2026-12-31T15:11:27.496Z"
+ "updatedAt": "2026-12-31T20:11:26.078Z"
 };
