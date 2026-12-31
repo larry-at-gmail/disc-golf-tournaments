@@ -889,6 +889,25 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110411"
   },
   {
+   "pdgaId": "110468",
+   "name": "SOWS 2026-2027 Whistlers Remix Pro Day",
+   "state": "OR",
+   "city": "Roseburg, OR",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-01-16",
+   "dateText": "Sat, Jan 16, 2027",
+   "url": "https://www.pdga.com/tour/event/110468",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
    "pdgaId": "109367",
    "name": "23rd Annual Humboldt County Ice Bowl (CEP Charity - Not Rated)",
    "state": "CA",
@@ -968,6 +987,25 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "110072"
+  },
+  {
+   "pdgaId": "110469",
+   "name": "SOWS 2026-2027 Whistlers Remix AM Day",
+   "state": "OR",
+   "city": "Roseburg, OR",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-01-17",
+   "dateText": "Sun, Jan 17, 2027",
+   "url": "https://www.pdga.com/tour/event/110469",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/Mlk_flex_at_fritz_2027",
@@ -2768,6 +2806,26 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
+   "url": "https://www.discgolfscene.com/tournaments/2026_Smash_and_Tap_Open_2027",
+   "name": "2027 Smash & Tap Open",
+   "course": "Eagle Island State Park",
+   "city": "Eagle, ID",
+   "state": "ID",
+   "dateText": "Fri-Sun, May 14-16, 2027",
+   "date": "2027-05-14",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MA3"
+   ],
+   "pdgaId": "109639"
+  },
+  {
    "pdgaId": "109585",
    "name": "2027 NADGT x Zanfel Washington Premier",
    "state": "WA",
@@ -3122,7 +3180,7 @@ window.TOURNAMENT_DATA = {
    "divisions": [
     "MA3"
    ],
-   "pdgaId": null
+   "pdgaId": "110471"
   },
   {
    "pdgaId": "109042",
@@ -3183,6 +3241,25 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "110086"
+  },
+  {
+   "pdgaId": "110079",
+   "name": "Idaho State Championship",
+   "state": "ID",
+   "city": "Rupert, ID",
+   "tier": "A",
+   "tiers": [
+    "A"
+   ],
+   "date": "2027-08-13",
+   "dateText": "Fri-Sun, Aug 13-15, 2027",
+   "url": "https://www.pdga.com/tour/event/110079",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
   },
   {
    "pdgaId": "109437",
@@ -3666,5 +3743,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2026-12-31T07:13:49.350Z"
+ "updatedAt": "2026-12-31T07:25:32.618Z"
 };

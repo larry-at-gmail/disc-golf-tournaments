@@ -135,7 +135,7 @@
     <div class="empty" id="empty" hidden></div>
   </div>
 </main>
-<script src="data.js?v=1798701229350"></script>
+<script src="data.js?v=1798701932618"></script>
 <script>
 const PUBLISHED = true;
 const $ = id => document.getElementById(id);
@@ -143,7 +143,7 @@ const COLS = [
   ['date', 'Date'], ['name', 'Tournament'], ['tier', 'Tier'], ['state', 'Location'],
   ['divisions', 'Division signups'], ['registered', 'Registered'], ['capacity', 'Allowed'], ['left', 'Spots left'],
 ];
-const GROUPS = { state: ['WA', 'OR', 'CA', 'AZ', 'NV', 'UT', 'TX'], tier: ['A', 'B', 'C'], div: ['MA60', 'MA3'] };
+const GROUPS = { state: ['WA', 'OR', 'CA', 'AZ', 'NV', 'UT', 'TX', 'ID'], tier: ['A', 'B', 'C'], div: ['MA60', 'MA3'] };
 let data = { tournaments: [], updatedAt: null };
 let sort = { key: 'date', dir: 1 };
 let polling = false;
