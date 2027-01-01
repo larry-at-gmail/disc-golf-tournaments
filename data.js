@@ -1,52 +1,61 @@
 window.TOURNAMENT_DATA = {
  "tournaments": [
   {
-   "url": "https://www.discgolfscene.com/tournaments/New_Years_Eve_Flex_Start_2026",
-   "name": "New Years Eve Flex Start",
-   "course": "Sprinkle Valley DGC",
-   "city": "Austin, TX",
-   "state": "TX",
-   "dateText": "Thu, Dec 31, 2026",
-   "date": "2026-12-31",
+   "pdgaId": "110478",
+   "name": "Grupe’s 2026 Amatuer Finale (Flex Start)",
+   "state": "CA",
+   "city": "Santee, CA",
    "tier": "C",
    "tiers": [
     "C"
    ],
-   "registered": 73,
+   "date": "2026-12-31",
+   "dateText": "Thu, Dec 31, 2026",
+   "url": "https://www.pdga.com/tour/event/110478",
+   "course": "",
+   "divisions": [],
+   "registered": null,
    "capacity": null,
    "open": false,
-   "divisions": [
-    "MP60",
-    "MA50",
-    "MA60",
-    "MA2",
-    "MA3",
-    "MA4"
-   ],
-   "pdgaId": "109858"
+   "pdgaOnly": true
   },
   {
-   "url": "https://www.discgolfscene.com/tournaments/NYE_Smash_Flex_Start_2026",
+   "pdgaId": "110370",
    "name": "NYE Smash (Flex Start)",
-   "course": "Gracepoint DGC",
-   "city": "Magnolia, TX",
    "state": "TX",
-   "dateText": "Thu, Dec 31, 2026",
-   "date": "2026-12-31",
-   "tier": "Flex C",
+   "city": "Magnolia, TX",
+   "tier": "C",
    "tiers": [
     "C"
    ],
-   "registered": 23,
+   "date": "2026-12-31",
+   "dateText": "Thu, Dec 31, 2026",
+   "url": "https://www.pdga.com/tour/event/110370",
+   "course": "",
+   "divisions": [],
+   "registered": null,
    "capacity": null,
    "open": false,
-   "divisions": [
-    "MA50",
-    "MA2",
-    "MA3",
-    "MA4"
+   "pdgaOnly": true
+  },
+  {
+   "pdgaId": "109858",
+   "name": "Mint Discs New Years Eve Flex",
+   "state": "TX",
+   "city": "Austin, TX",
+   "tier": "C",
+   "tiers": [
+    "C"
    ],
-   "pdgaId": "110370"
+   "date": "2026-12-31",
+   "dateText": "Thu, Dec 31, 2026",
+   "url": "https://www.pdga.com/tour/event/109858",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/4th_Annual_New_Year_New_Rating_Flex_2027",
@@ -60,7 +69,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 50,
+   "registered": 56,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -85,7 +94,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 3,
+   "registered": 7,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -110,7 +119,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 6,
+   "registered": 11,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -185,7 +194,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 16,
+   "registered": 17,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -260,7 +269,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 30,
+   "registered": 31,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -307,7 +316,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 52,
+   "registered": 58,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -351,7 +360,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 30,
+   "registered": 31,
    "capacity": 53,
    "open": true,
    "divisions": [
@@ -512,7 +521,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 112,
+   "registered": 114,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -560,7 +569,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 25,
+   "registered": 26,
    "capacity": 100,
    "open": true,
    "divisions": [
@@ -922,7 +931,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 115,
+   "registered": 119,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -1063,7 +1072,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 20,
+   "registered": 23,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1127,7 +1136,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 9,
+   "registered": 10,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1387,7 +1396,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 54,
+   "registered": 55,
    "capacity": 110,
    "open": true,
    "divisions": [
@@ -1412,7 +1421,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 19,
+   "registered": 21,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1578,7 +1587,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 41,
+   "registered": 42,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -1621,7 +1630,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 53,
+   "registered": 54,
    "capacity": 108,
    "open": true,
    "divisions": [
@@ -1788,7 +1797,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 12,
+   "registered": 13,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1908,7 +1917,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 52,
+   "registered": 53,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -2350,7 +2359,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 22,
+   "registered": 23,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -2605,7 +2614,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 9,
+   "registered": 10,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -2630,7 +2639,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 10,
+   "registered": 11,
    "capacity": 190,
    "open": true,
    "divisions": [
@@ -2746,7 +2755,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 8,
+   "registered": 11,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -3832,23 +3841,28 @@ window.TOURNAMENT_DATA = {
    "pdgaOnly": true
   },
   {
-   "pdgaId": "109437",
+   "url": "https://www.discgolfscene.com/tournaments/2027_Austin_Amateur_Series_Qualifier_Mary_Moore_Searight",
    "name": "2027 Austin Amateur Series Qualifier - Mary Moore Searight",
-   "state": "TX",
+   "course": "Searight Park",
    "city": "Austin, TX",
+   "state": "TX",
+   "dateText": "Sat, Aug 14, 2027",
+   "date": "2027-08-14",
    "tier": "C",
    "tiers": [
     "C"
    ],
-   "date": "2027-08-14",
-   "dateText": "Sat, Aug 14, 2027",
-   "url": "https://www.pdga.com/tour/event/109437",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
    "open": false,
-   "pdgaOnly": true
+   "divisions": [
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "109437"
   },
   {
    "pdgaId": "109621",
@@ -4386,5 +4400,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2026-12-31T21:38:51.769Z"
+ "updatedAt": "2027-01-01T01:12:06.738Z"
 };
