@@ -1,63 +1,6 @@
 window.TOURNAMENT_DATA = {
  "tournaments": [
   {
-   "pdgaId": "110478",
-   "name": "Grupe’s 2026 Amatuer Finale (Flex Start)",
-   "state": "CA",
-   "city": "Santee, CA",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2026-12-31",
-   "dateText": "Thu, Dec 31, 2026",
-   "url": "https://www.pdga.com/tour/event/110478",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
-  },
-  {
-   "pdgaId": "110370",
-   "name": "NYE Smash (Flex Start)",
-   "state": "TX",
-   "city": "Magnolia, TX",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2026-12-31",
-   "dateText": "Thu, Dec 31, 2026",
-   "url": "https://www.pdga.com/tour/event/110370",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
-  },
-  {
-   "pdgaId": "109858",
-   "name": "Mint Discs New Years Eve Flex",
-   "state": "TX",
-   "city": "Austin, TX",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2026-12-31",
-   "dateText": "Thu, Dec 31, 2026",
-   "url": "https://www.pdga.com/tour/event/109858",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
-  },
-  {
    "url": "https://www.discgolfscene.com/tournaments/4th_Annual_New_Year_New_Rating_Flex_2027",
    "name": "4th Annual New Year New Rating Flex",
    "course": "Northside Christian Church",
@@ -69,7 +12,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 63,
+   "registered": 90,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -94,7 +37,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 8,
+   "registered": 21,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -119,7 +62,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 15,
+   "registered": 29,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -194,7 +137,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 19,
+   "registered": 21,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -244,7 +187,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 25,
+   "registered": 28,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -316,7 +259,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 67,
+   "registered": 66,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -382,7 +325,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 18,
+   "registered": 21,
    "capacity": 80,
    "open": true,
    "divisions": [
@@ -931,7 +874,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 122,
+   "registered": 123,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -1136,7 +1079,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 11,
+   "registered": 12,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1466,7 +1409,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 40,
+   "registered": 41,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -1610,7 +1553,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 123,
+   "registered": 124,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -1843,7 +1786,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 8,
+   "registered": 9,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -2000,6 +1943,44 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110368"
   },
   {
+   "pdgaId": "110499",
+   "name": "SOWS 2026-2027 Tom Pearce AM Day",
+   "state": "OR",
+   "city": "Grants Pass, OR",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-02-06",
+   "dateText": "Sat, Feb 6, 2027",
+   "url": "https://www.pdga.com/tour/event/110499",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
+   "pdgaId": "110502",
+   "name": "Sows 2026-2027 Tom Pearce Pro Day",
+   "state": "OR",
+   "city": "Grants Pass, OR",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-02-07",
+   "dateText": "Sun, Feb 7, 2027",
+   "url": "https://www.pdga.com/tour/event/110502",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
    "pdgaId": "109864",
    "name": "Waterloo Disc Golf Club's 27th Annual Ice Bowl (CEP Charity - Not Rated)",
    "state": "TX",
@@ -2030,7 +2011,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 41,
+   "registered": 42,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -2359,7 +2340,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 24,
+   "registered": 25,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -2470,7 +2451,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": null,
    "capacity": null,
-   "open": false,
+   "open": true,
    "divisions": [
     "MP60",
     "MA50",
@@ -2541,7 +2522,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": 6,
    "capacity": null,
-   "open": false,
+   "open": true,
    "divisions": [
     "MP60",
     "MA50",
@@ -2550,6 +2531,31 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "110378"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/2027_Cowtown_Throwdown_presented_by_Innova_Disc_Golf_2027",
+   "name": "2027 Cowtown Classic supported by Innova Disc Golf",
+   "course": "Prado Regional Park",
+   "city": "Chino, CA",
+   "state": "CA",
+   "dateText": "Sat, Mar 6, 2027",
+   "date": "2027-03-06",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4"
+   ],
+   "pdgaId": "110508"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/2027_AGL_Open_Presented_By_Innova_Discs_2027",
@@ -2946,7 +2952,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 2,
+   "registered": 3,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -3124,6 +3130,25 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110408"
   },
   {
+   "pdgaId": "110509",
+   "name": "7th Annual Bert Cotton Memorial Presented by Helix & Supported by Innova",
+   "state": "CA",
+   "city": "La Quinta, CA",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-04-10",
+   "dateText": "Sat-Sun, Apr 10-11, 2027",
+   "url": "https://www.pdga.com/tour/event/110509",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
    "pdgaId": "109023",
    "name": "Discraft's Resistance Discs Open",
    "state": "OR",
@@ -3265,7 +3290,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 28,
+   "registered": 29,
    "capacity": 200,
    "open": true,
    "divisions": [
@@ -4400,5 +4425,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2027-01-01T05:12:06.634Z"
+ "updatedAt": "2027-01-01T15:12:07.072Z"
 };
