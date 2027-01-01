@@ -12,7 +12,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 90,
+   "registered": 112,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -21,7 +21,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109220"
   },
@@ -37,7 +39,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 21,
+   "registered": 35,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -46,7 +48,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109877"
   },
@@ -62,7 +66,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 29,
+   "registered": 49,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -71,7 +75,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109876"
   },
@@ -96,7 +102,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110392"
   },
@@ -121,7 +129,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109146"
   },
@@ -137,7 +147,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 21,
+   "registered": 22,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -146,7 +156,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109385"
   },
@@ -171,7 +183,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109805"
   },
@@ -187,7 +201,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 28,
+   "registered": 29,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -212,7 +226,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 32,
+   "registered": 38,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -220,7 +234,8 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40"
    ],
    "pdgaId": "109946"
   },
@@ -243,7 +258,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110193"
   },
@@ -266,7 +283,8 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40"
    ],
    "pdgaId": "109312"
   },
@@ -287,7 +305,9 @@ window.TOURNAMENT_DATA = {
    "open": false,
    "divisions": [
     "MA50",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109736"
   },
@@ -325,14 +345,16 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 21,
+   "registered": 22,
    "capacity": 80,
    "open": true,
    "divisions": [
     "MP60",
     "MA50",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110194"
   },
@@ -357,7 +379,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109951"
   },
@@ -382,7 +406,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110357"
   },
@@ -425,7 +451,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109328"
   },
@@ -448,7 +476,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA60",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108959"
   },
@@ -473,7 +503,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108993"
   },
@@ -496,7 +528,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA60",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109017"
   },
@@ -521,7 +555,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109425"
   },
@@ -546,7 +582,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109972"
   },
@@ -571,7 +609,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110400"
   },
@@ -595,7 +635,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110188"
   },
@@ -617,7 +659,8 @@ window.TOURNAMENT_DATA = {
    "divisions": [
     "MA50",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA50"
    ],
    "pdgaId": "110186"
   },
@@ -664,7 +707,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109799"
   },
@@ -689,7 +734,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109952"
   },
@@ -713,7 +760,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110276"
   },
@@ -737,7 +786,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110277"
   },
@@ -761,7 +812,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110279"
   },
@@ -785,7 +838,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110280"
   },
@@ -801,7 +856,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 7,
+   "registered": 8,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -810,7 +865,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110008"
   },
@@ -833,7 +890,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110468"
   },
@@ -858,7 +917,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108987"
   },
@@ -874,7 +935,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 123,
+   "registered": 124,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -882,7 +943,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109258"
   },
@@ -907,7 +970,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109600"
   },
@@ -932,7 +997,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110133"
   },
@@ -953,7 +1020,9 @@ window.TOURNAMENT_DATA = {
    "open": false,
    "divisions": [
     "MA50",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110382"
   },
@@ -976,7 +1045,8 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA50"
    ],
    "pdgaId": "109562"
   },
@@ -999,7 +1069,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110411"
   },
@@ -1023,7 +1095,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110131"
   },
@@ -1047,6 +1121,27 @@ window.TOURNAMENT_DATA = {
     "MA3"
    ],
    "pdgaId": "109597"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/The_5th_Annual_Prickly_Pear_Classic_2027",
+   "name": "The 5th Annual Prickly Pear Classic Sponsored by Discraft",
+   "course": "Flying Armadillo DGC",
+   "city": "San Marcos, TX",
+   "state": "TX",
+   "dateText": "Sat, Jan 16, 2027",
+   "date": "2027-01-16",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": 34,
+   "capacity": 72,
+   "open": true,
+   "divisions": [
+    "FA40",
+    "FA50"
+   ],
+   "pdgaId": "109444"
   },
   {
    "pdgaId": "109367",
@@ -1079,7 +1174,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 12,
+   "registered": 13,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1087,7 +1182,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110072"
   },
@@ -1112,7 +1209,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109878"
   },
@@ -1137,7 +1236,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110010"
   },
@@ -1160,7 +1261,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110469"
   },
@@ -1184,7 +1287,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110180"
   },
@@ -1208,7 +1313,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110282"
   },
@@ -1232,7 +1339,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110283"
   },
@@ -1275,7 +1384,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110284"
   },
@@ -1299,7 +1410,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110285"
   },
@@ -1323,7 +1436,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110286"
   },
@@ -1348,7 +1463,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110225"
   },
@@ -1393,7 +1510,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109369"
   },
@@ -1417,7 +1536,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109545"
   },
@@ -1441,7 +1562,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109538"
   },
@@ -1464,7 +1587,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109353"
   },
@@ -1489,7 +1614,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109874"
   },
@@ -1514,7 +1641,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110153"
   },
@@ -1530,14 +1659,16 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 42,
+   "registered": 43,
    "capacity": 90,
    "open": true,
    "divisions": [
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109500"
   },
@@ -1573,7 +1704,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 54,
+   "registered": 55,
    "capacity": 108,
    "open": true,
    "divisions": [
@@ -1582,7 +1713,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109879"
   },
@@ -1606,7 +1739,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109198"
   },
@@ -1622,7 +1757,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 51,
+   "registered": 52,
    "capacity": 150,
    "open": true,
    "divisions": [
@@ -1631,7 +1766,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110431"
   },
@@ -1656,7 +1793,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110291"
   },
@@ -1680,7 +1819,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109495"
   },
@@ -1724,7 +1865,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110377"
   },
@@ -1748,7 +1891,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110103"
   },
@@ -1770,7 +1915,9 @@ window.TOURNAMENT_DATA = {
    "divisions": [
     "MP60",
     "MA50",
-    "MA60"
+    "MA60",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109179"
   },
@@ -1795,7 +1942,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109845"
   },
@@ -1820,7 +1969,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109629"
   },
@@ -1844,7 +1995,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108954"
   },
@@ -1860,7 +2013,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 54,
+   "registered": 55,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -1868,7 +2021,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109147"
   },
@@ -1891,7 +2046,8 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40"
    ],
    "pdgaId": "109311"
   },
@@ -1914,7 +2070,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109356"
   },
@@ -1938,7 +2096,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110368"
   },
@@ -2040,7 +2200,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109998"
   },
@@ -2064,7 +2226,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109323"
   },
@@ -2088,7 +2252,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109336"
   },
@@ -2131,7 +2297,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110434"
   },
@@ -2155,7 +2323,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108990"
   },
@@ -2179,7 +2349,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109661"
   },
@@ -2229,7 +2401,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109784"
   },
@@ -2253,7 +2427,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110059"
   },
@@ -2276,7 +2452,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109309"
   },
@@ -2300,7 +2478,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110403"
   },
@@ -2324,7 +2504,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109539"
   },
@@ -2347,7 +2529,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109920"
   },
@@ -2371,9 +2555,32 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110384"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/5th_Annual_Bluebonnet_Womens_Open_2027",
+   "name": "5th Annual Bluebonnet Women's Open",
+   "course": "Monahan Ranch DGC",
+   "city": "San Antonio, TX",
+   "state": "TX",
+   "dateText": "Sat, Feb 20, 2027",
+   "date": "2027-02-20",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": true,
+   "divisions": [
+    "FA40",
+    "FA50"
+   ],
+   "pdgaId": "109976"
   },
   {
    "pdgaId": "109766",
@@ -2433,7 +2640,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109340"
   },
@@ -2456,7 +2665,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110073"
   },
@@ -2482,7 +2693,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109741"
   },
@@ -2498,13 +2711,15 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 13,
+   "registered": 14,
    "capacity": 74,
    "open": true,
    "divisions": [
     "MA50",
     "MA60",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110269"
   },
@@ -2528,7 +2743,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110378"
   },
@@ -2553,7 +2770,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110508"
   },
@@ -2578,9 +2797,32 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109884"
+  },
+  {
+   "url": "https://www.discgolfscene.com/tournaments/The_Owl_Open_2027",
+   "name": "The Owl Open",
+   "course": "Kit Carson Park",
+   "city": "Escondido, CA",
+   "state": "CA",
+   "dateText": "Sat, Mar 6, 2027",
+   "date": "2027-03-06",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "FA40",
+    "FA50"
+   ],
+   "pdgaId": "109563"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Yucaipa_Open_2027_Presented_by_Innova_Champion_Discs",
@@ -2604,7 +2846,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109177"
   },
@@ -2629,7 +2873,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109531"
   },
@@ -2651,7 +2897,9 @@ window.TOURNAMENT_DATA = {
    "divisions": [
     "MA50",
     "MA60",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109515"
   },
@@ -2676,7 +2924,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109427"
   },
@@ -2701,7 +2951,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110065"
   },
@@ -2725,7 +2977,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110146"
   },
@@ -2770,7 +3024,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109883"
   },
@@ -2793,7 +3049,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109313"
   },
@@ -2817,7 +3075,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109432"
   },
@@ -2898,7 +3158,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109668"
   },
@@ -2961,7 +3223,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109846"
   },
@@ -2986,7 +3250,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109429"
   },
@@ -3011,7 +3277,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110064"
   },
@@ -3054,7 +3322,9 @@ window.TOURNAMENT_DATA = {
    "divisions": [
     "MP60",
     "MA50",
-    "MA60"
+    "MA60",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108956"
   },
@@ -3078,7 +3348,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110084"
   },
@@ -3102,7 +3374,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109433"
   },
@@ -3125,7 +3399,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110408"
   },
@@ -3207,7 +3483,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109603"
   },
@@ -3230,7 +3508,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA60",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109652"
   },
@@ -3255,7 +3535,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109332"
   },
@@ -3298,7 +3580,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109041"
   },
@@ -3479,7 +3763,8 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40"
    ],
    "pdgaId": "109460"
   },
@@ -3504,7 +3789,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109430"
   },
@@ -3566,7 +3853,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109993"
   },
@@ -3609,7 +3898,9 @@ window.TOURNAMENT_DATA = {
     "MP60",
     "MA50",
     "MA60",
-    "MA2"
+    "MA2",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109592"
   },
@@ -3671,7 +3962,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109435"
   },
@@ -3736,7 +4029,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109436"
   },
@@ -3778,7 +4073,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110471"
   },
@@ -3842,7 +4139,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110086"
   },
@@ -3885,7 +4184,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109437"
   },
@@ -3944,7 +4245,9 @@ window.TOURNAMENT_DATA = {
    "open": false,
    "divisions": [
     "MA50",
-    "MA60"
+    "MA60",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109650"
   },
@@ -4026,7 +4329,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109426"
   },
@@ -4089,7 +4394,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "108913"
   },
@@ -4133,7 +4440,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109428"
   },
@@ -4156,7 +4465,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "110409"
   },
@@ -4316,7 +4627,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109438"
   },
@@ -4341,7 +4654,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109604"
   },
@@ -4365,7 +4680,9 @@ window.TOURNAMENT_DATA = {
     "MA50",
     "MA60",
     "MA2",
-    "MA3"
+    "MA3",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109823"
   },
@@ -4390,7 +4707,9 @@ window.TOURNAMENT_DATA = {
     "MA60",
     "MA2",
     "MA3",
-    "MA4"
+    "MA4",
+    "FA40",
+    "FA50"
    ],
    "pdgaId": "109617"
   }
@@ -4425,5 +4744,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2027-01-01T15:12:07.072Z"
+ "updatedAt": "2027-01-01T17:53:25.106Z"
 };
