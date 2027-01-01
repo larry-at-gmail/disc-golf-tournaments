@@ -12,7 +12,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 112,
+   "registered": 122,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -39,7 +39,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 35,
+   "registered": 44,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -66,7 +66,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 49,
+   "registered": 58,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -93,7 +93,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 8,
+   "registered": 10,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -147,7 +147,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 22,
+   "registered": 23,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -201,7 +201,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 29,
+   "registered": 33,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -276,7 +276,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 66,
+   "registered": 67,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -323,7 +323,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 31,
+   "registered": 32,
    "capacity": 53,
    "open": true,
    "divisions": [
@@ -345,7 +345,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 22,
+   "registered": 23,
    "capacity": 80,
    "open": true,
    "divisions": [
@@ -653,7 +653,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 12,
+   "registered": 14,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -699,7 +699,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 33,
+   "registered": 34,
    "capacity": 45,
    "open": true,
    "divisions": [
@@ -1062,7 +1062,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 9,
+   "registered": 10,
    "capacity": 65,
    "open": true,
    "divisions": [
@@ -1684,7 +1684,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 124,
+   "registered": 125,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -2013,7 +2013,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 55,
+   "registered": 56,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -2171,7 +2171,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 42,
+   "registered": 43,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -2419,7 +2419,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 5,
+   "registered": 8,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -2711,7 +2711,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 14,
+   "registered": 16,
    "capacity": 74,
    "open": true,
    "divisions": [
@@ -2788,7 +2788,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 39,
+   "registered": 40,
    "capacity": 136,
    "open": true,
    "divisions": [
@@ -4744,5 +4744,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2027-01-01T17:53:25.106Z"
+ "updatedAt": "2027-01-01T20:12:46.979Z"
 };
