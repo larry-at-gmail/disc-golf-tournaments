@@ -1,112 +1,80 @@
 window.TOURNAMENT_DATA = {
  "tournaments": [
   {
-   "url": "https://www.discgolfscene.com/tournaments/4th_Annual_New_Year_New_Rating_Flex_2027",
-   "name": "4th Annual New Year New Rating Flex",
-   "course": "Northside Christian Church",
-   "city": "Spring, TX",
-   "state": "TX",
-   "dateText": "Fri, Jan 1, 2027",
-   "date": "2027-01-01",
-   "tier": "Flex C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 122,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MP60",
-    "MA50",
-    "MA60",
-    "MA2",
-    "MA3",
-    "MA4",
-    "FA40",
-    "FA50"
-   ],
-   "pdgaId": "109220"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2nd_Annual_New_Years_Day_Hangover_Flexes_at_the_Hideaway_with_Palmer_Scorpion_2027",
-   "name": "2nd New Years Day Hangover Flexes at the Hideaway with Palmer!! (Scorpion)",
-   "course": "The Hideaway Disc Golf Ranch",
-   "city": "Terrell, TX",
-   "state": "TX",
-   "dateText": "Fri, Jan 1, 2027",
-   "date": "2027-01-01",
-   "tier": "Flex C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 44,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MP60",
-    "MA50",
-    "MA60",
-    "MA2",
-    "MA3",
-    "MA4",
-    "FA40",
-    "FA50"
-   ],
-   "pdgaId": "109877"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/2nd_New_Years_Day_Hangover_Flexes_at_the_Hideaway_with_Palmer_Road_Runner_2027",
-   "name": "2nd New Years Day Hangover Flexes at the Hideaway with Palmer!! (Road Runner)",
-   "course": "The Hideaway Disc Golf Ranch",
-   "city": "Terrell, TX",
-   "state": "TX",
-   "dateText": "Fri, Jan 1, 2027",
-   "date": "2027-01-01",
-   "tier": "Flex C",
-   "tiers": [
-    "C"
-   ],
-   "registered": 58,
-   "capacity": null,
-   "open": true,
-   "divisions": [
-    "MP60",
-    "MA50",
-    "MA60",
-    "MA2",
-    "MA3",
-    "MA4",
-    "FA40",
-    "FA50"
-   ],
-   "pdgaId": "109876"
-  },
-  {
-   "url": "https://www.discgolfscene.com/tournaments/New_Year_Hangover_2026_2027",
+   "pdgaId": "110392",
    "name": "New Year Hangover 2027",
-   "course": "Tom Bass Regional Park",
-   "city": "Houston, TX",
    "state": "TX",
-   "dateText": "Fri, Jan 1, 2027",
-   "date": "2027-01-01",
+   "city": "houston, TX",
    "tier": "C",
    "tiers": [
     "C"
    ],
-   "registered": 10,
+   "date": "2027-01-01",
+   "dateText": "Fri, Jan 1, 2027",
+   "url": "https://www.pdga.com/tour/event/110392",
+   "course": "",
+   "divisions": [],
+   "registered": null,
    "capacity": null,
-   "open": true,
-   "divisions": [
-    "MP60",
-    "MA50",
-    "MA60",
-    "MA2",
-    "MA3",
-    "MA4",
-    "FA40",
-    "FA50"
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
+   "pdgaId": "109877",
+   "name": "2nd New Years Day Hangover Flexes at the Hideaway with Palmer!! (Scorpion)",
+   "state": "TX",
+   "city": "Terrell, TX",
+   "tier": "C",
+   "tiers": [
+    "C"
    ],
-   "pdgaId": "110392"
+   "date": "2027-01-01",
+   "dateText": "Fri, Jan 1, 2027",
+   "url": "https://www.pdga.com/tour/event/109877",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
+   "pdgaId": "109876",
+   "name": "2nd New Years Day Hangover Flexes at the Hideaway with Palmer!! (Road Runner)",
+   "state": "TX",
+   "city": "Terrell, TX",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-01-01",
+   "dateText": "Fri, Jan 1, 2027",
+   "url": "https://www.pdga.com/tour/event/109876",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
+  },
+  {
+   "pdgaId": "109220",
+   "name": "4th Annual New Year New Rating Flex",
+   "state": "TX",
+   "city": "Spring, TX",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "date": "2027-01-01",
+   "dateText": "Fri, Jan 1, 2027",
+   "url": "https://www.pdga.com/tour/event/109220",
+   "course": "",
+   "divisions": [],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "pdgaOnly": true
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/La_Mirada_Membership_Drive_2027",
@@ -120,8 +88,8 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 196,
-   "capacity": 194,
+   "registered": 195,
+   "capacity": 195,
    "open": false,
    "divisions": [
     "MP60",
@@ -147,7 +115,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 23,
+   "registered": 31,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -176,7 +144,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": 72,
    "capacity": 72,
-   "open": true,
+   "open": false,
    "divisions": [
     "MP60",
     "MA50",
@@ -201,7 +169,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 33,
+   "registered": 44,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -226,7 +194,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 38,
+   "registered": 47,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -253,7 +221,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": 80,
    "capacity": 80,
-   "open": true,
+   "open": false,
    "divisions": [
     "MA50",
     "MA60",
@@ -276,7 +244,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 67,
+   "registered": 69,
    "capacity": 90,
    "open": true,
    "divisions": [
@@ -300,7 +268,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 89,
+   "registered": 90,
    "capacity": 89,
    "open": false,
    "divisions": [
@@ -323,7 +291,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 32,
+   "registered": 35,
    "capacity": 53,
    "open": true,
    "divisions": [
@@ -345,7 +313,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 23,
+   "registered": 25,
    "capacity": 80,
    "open": true,
    "divisions": [
@@ -413,23 +381,31 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "110357"
   },
   {
-   "pdgaId": "110358",
-   "name": "Dog Haus Open warm up 2 (Flex Start)",
-   "state": "CA",
+   "url": "https://www.discgolfscene.com/tournaments/Dog_Haus_Open_warm_up_2_Flex_Start_2027",
+   "name": "Dog Haus Open warm up 2(Flex Start)",
+   "course": "Mast Park",
    "city": "Santee, CA",
-   "tier": "C",
+   "state": "CA",
+   "dateText": "Fri, Jan 8, 2027",
+   "date": "2027-01-08",
+   "tier": "Flex C",
    "tiers": [
     "C"
    ],
-   "date": "2027-01-08",
-   "dateText": "Fri, Jan 8, 2027",
-   "url": "https://www.pdga.com/tour/event/110358",
-   "course": "",
-   "divisions": [],
    "registered": null,
    "capacity": null,
-   "open": false,
-   "pdgaOnly": true
+   "open": true,
+   "divisions": [
+    "MP60",
+    "MA50",
+    "MA60",
+    "MA2",
+    "MA3",
+    "MA4",
+    "FA40",
+    "FA50"
+   ],
+   "pdgaId": "110358"
   },
   {
    "url": "https://www.discgolfscene.com/tournaments/The_Matty_Open_2027",
@@ -699,7 +675,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 34,
+   "registered": 37,
    "capacity": 45,
    "open": true,
    "divisions": [
@@ -935,7 +911,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 124,
+   "registered": 126,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -1087,7 +1063,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 23,
+   "registered": 24,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1134,7 +1110,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 34,
+   "registered": 36,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1174,7 +1150,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 13,
+   "registered": 14,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1481,7 +1457,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 21,
+   "registered": 22,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -1503,7 +1479,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 11,
+   "registered": 12,
    "capacity": 84,
    "open": true,
    "divisions": [
@@ -1528,7 +1504,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 41,
+   "registered": 42,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -1684,7 +1660,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 125,
+   "registered": 127,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -1933,7 +1909,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 9,
+   "registered": 10,
    "capacity": 72,
    "open": true,
    "divisions": [
@@ -2013,7 +1989,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 56,
+   "registered": 58,
    "capacity": 160,
    "open": true,
    "divisions": [
@@ -2171,7 +2147,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "A"
    ],
-   "registered": 43,
+   "registered": 44,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -2470,9 +2446,9 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
+   "registered": 1,
+   "capacity": 72,
+   "open": true,
    "divisions": [
     "MA50",
     "MA60",
@@ -2522,7 +2498,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 25,
+   "registered": 26,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -2547,9 +2523,9 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": null,
-   "capacity": null,
-   "open": false,
+   "registered": 8,
+   "capacity": 200,
+   "open": true,
    "divisions": [
     "MA50",
     "MA60",
@@ -2632,9 +2608,9 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": null,
+   "registered": 1,
    "capacity": null,
-   "open": false,
+   "open": true,
    "divisions": [
     "MA50",
     "MA60",
@@ -2658,8 +2634,8 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": null,
-   "capacity": null,
+   "registered": 2,
+   "capacity": 144,
    "open": true,
    "divisions": [
     "MP60",
@@ -2711,7 +2687,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 16,
+   "registered": 17,
    "capacity": 74,
    "open": true,
    "divisions": [
@@ -2763,7 +2739,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": null,
    "capacity": null,
-   "open": false,
+   "open": true,
    "divisions": [
     "MP60",
     "MA50",
@@ -2917,7 +2893,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": null,
    "capacity": null,
-   "open": false,
+   "open": true,
    "divisions": [
     "MP60",
     "MA50",
@@ -2969,7 +2945,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 7,
+   "registered": 8,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -3015,7 +2991,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "B"
    ],
-   "registered": 11,
+   "registered": 12,
    "capacity": 144,
    "open": true,
    "divisions": [
@@ -3067,7 +3043,7 @@ window.TOURNAMENT_DATA = {
    "tiers": [
     "C"
    ],
-   "registered": 1,
+   "registered": 2,
    "capacity": null,
    "open": true,
    "divisions": [
@@ -3082,6 +3058,27 @@ window.TOURNAMENT_DATA = {
    "pdgaId": "109432"
   },
   {
+   "url": "https://www.discgolfscene.com/tournaments/The_3rd_Annual_Tumbleweed_Toss_A_Wildflower_Disc_Golf_Tour_Event_2027",
+   "name": "The 3rd Annual Tumbleweed Toss - A Wildflower Disc Golf Tour Event",
+   "course": "Rocky Hills DGC",
+   "city": "Ovalo, TX",
+   "state": "TX",
+   "dateText": "Sat, Mar 20, 2027",
+   "date": "2027-03-20",
+   "tier": "C",
+   "tiers": [
+    "C"
+   ],
+   "registered": null,
+   "capacity": null,
+   "open": false,
+   "divisions": [
+    "FA40",
+    "FA50"
+   ],
+   "pdgaId": "110023"
+  },
+  {
    "pdgaId": "110361",
    "name": "West Sound Invitational - Club Members Only (Rated)",
    "state": "WA",
@@ -3093,25 +3090,6 @@ window.TOURNAMENT_DATA = {
    "date": "2027-03-20",
    "dateText": "Sat, Mar 20, 2027",
    "url": "https://www.pdga.com/tour/event/110361",
-   "course": "",
-   "divisions": [],
-   "registered": null,
-   "capacity": null,
-   "open": false,
-   "pdgaOnly": true
-  },
-  {
-   "pdgaId": "110023",
-   "name": "3rd Annual Tumbleweed Toss - A Wildflower Disc Golf Tour Event",
-   "state": "TX",
-   "city": "Ovalo, TX",
-   "tier": "C",
-   "tiers": [
-    "C"
-   ],
-   "date": "2027-03-20",
-   "dateText": "Sat, Mar 20, 2027",
-   "url": "https://www.pdga.com/tour/event/110023",
    "course": "",
    "divisions": [],
    "registered": null,
@@ -3342,7 +3320,7 @@ window.TOURNAMENT_DATA = {
    ],
    "registered": null,
    "capacity": null,
-   "open": false,
+   "open": true,
    "divisions": [
     "MP60",
     "MA50",
@@ -4744,5 +4722,5 @@ window.TOURNAMENT_DATA = {
    "checkedAt": "2026-12-30T21:43:10.069Z"
   }
  },
- "updatedAt": "2027-01-01T20:12:46.979Z"
+ "updatedAt": "2027-01-02T01:12:46.934Z"
 };
